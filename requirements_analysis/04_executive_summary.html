@@ -1,0 +1,130 @@
+<title>Rider 360° — Executive Brief</title>
+<style>
+  :root{--ground:#06090B;--panel:#0C1311;--panel2:#0E1815;--line:#16221E;--line2:#1F302A;
+  --body:#9FB4AC;--high:#D7E5DF;--dim:#6B807A;--neon:#39FF8B;--soft:#7CFFC4;--fill:#12231B;
+  --amber:#FFB454;--red:#FF5C6C;--cyan:#54D8FF;
+  --mono:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:920px;margin:0 auto;padding:0 24px}
+  h1{color:var(--high);font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.03em;margin:0;line-height:1.04;text-wrap:balance}
+  h2{color:var(--high);font-size:1.2rem;margin:0 0 4px;letter-spacing:-.01em}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--neon)}
+  .mono{font-family:var(--mono)} .neon{color:var(--neon)} .dim{color:var(--dim)}
+  header{padding:84px 0 36px}
+  header .lead{font-size:clamp(1.05rem,1.8vw,1.3rem);color:var(--high);max-width:60ch;margin:22px 0 0}
+  section{padding:30px 0;border-top:1px solid var(--line)}
+  .row{display:grid;grid-template-columns:160px 1fr;gap:24px;align-items:start}
+  .row .lbl{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);padding-top:3px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+  .c{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .c .v{font-family:var(--mono);font-size:1.5rem;color:var(--neon);font-variant-numeric:tabular-nums;line-height:1}
+  .c .k{font-size:.8rem;color:var(--body);margin-top:8px}
+  ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+  li{display:grid;grid-template-columns:auto 1fr;gap:11px;font-size:.95rem;align-items:start}
+  li::before{content:"›";color:var(--neon);font-family:var(--mono);font-weight:700}
+  .phase{display:grid;grid-template-columns:auto 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border-bottom:none}
+  .phase .p{font-family:var(--mono);color:var(--neon);font-size:.8rem;white-space:nowrap;padding-top:2px}
+  .phase b{color:var(--high)}
+  .pill{display:inline-flex;gap:7px;align-items:center;font-family:var(--mono);font-size:.7rem;padding:4px 10px;border-radius:100px;border:1px solid var(--line2);background:var(--fill);color:var(--soft)}
+  .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+  .links a{font-family:var(--mono);font-size:.8rem;color:var(--soft);text-decoration:none;border:1px solid var(--line2);background:var(--panel);padding:9px 14px;border-radius:10px;transition:.2s}
+  .links a:hover{border-color:var(--neon);color:var(--neon)}
+  .links a:focus-visible{outline:2px solid var(--neon);outline-offset:2px}
+  footer{border-top:1px solid var(--line);padding:30px 0 64px;color:var(--dim);font-size:.82rem}
+  @media(max-width:680px){.row{grid-template-columns:1fr;gap:8px}.cards{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:no-preference){header h1 .g{text-shadow:0 0 28px rgba(57,255,139,.4)}}
+</style>
+
+<main class="wrap">
+  <header>
+    <span class="eyebrow">Requirements Analysis · Executive Brief</span>
+    <h1>One rider. Three days. <span class="neon g">Understood in seconds.</span></h1>
+    <p class="lead">A pitch for an AI system that turns Yulu's raw event logs into a clear, day-by-day picture of any rider — what they did, what failed, and what they'll need next.</p>
+  </header>
+
+  <section><div class="row">
+    <div class="lbl">The problem</div>
+    <div><p>Understanding a single rider today means an expert digging through <b class="mono neon">30,000–48,000</b> cryptic events per 3 days. It's slow, expert-only, and easy to get wrong — so most questions about riders simply go unanswered.</p></div>
+  </div></section>
+
+  <section><div class="row">
+    <div class="lbl">The solution</div>
+    <div>
+      <p>Type a rider ID → AI agents pull the last 3 days, rebuild every journey, reason about what <i>really</i> happened (events from phones drop and arrive late), and write a plain-English story with charts. It remembers each rider, getting sharper every lookup.</p>
+      <div class="cards" style="margin-top:14px">
+        <div class="c"><div class="v">360°</div><div class="k">rides · swaps · KYC · plans · payments · problems</div></div>
+        <div class="c"><div class="v">Predicts</div><div class="k">what the rider needs before they ask</div></div>
+        <div class="c"><div class="v">Chat</div><div class="k">ask the data in plain English</div></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section><div class="row">
+    <div class="lbl">Already proven</div>
+    <div>
+      <p style="margin-bottom:14px">From a first pass over the real data — before building anything:</p>
+      <ul>
+        <li><b style="color:var(--high)">~39% of end-ride lock commands fail</b> — unsecured bikes &amp; open billing (pending one verification).</li>
+        <li><b style="color:var(--high)">11M+ battery-swap failures</b> in 3 days; swap success ≈ 69%, DIY ≈ 57%.</li>
+        <li><b style="color:var(--high)">A hidden bot account</b> (2.9M events) skewing every existing metric — now flagged for exclusion.</li>
+        <li><b style="color:var(--high)">~40% of all rows are polling noise</b> — a direct storage &amp; query-cost saving.</li>
+        <li><b style="color:var(--high)">397 distinct analyses</b> cataloged; <b class="neon">324 buildable today</b> from event names alone.</li>
+      </ul>
+    </div>
+  </div></section>
+
+  <section><div class="row">
+    <div class="lbl">What it runs on</div>
+    <div>
+      <p>AWS-managed building blocks — no new infrastructure to invent.</p>
+      <div class="links" style="pointer-events:none">
+        <span class="pill">Bedrock · Converse API</span><span class="pill">Claude + Amazon Nova</span>
+        <span class="pill">Strands Agents</span><span class="pill">AgentCore runtime + memory</span><span class="pill">Code Interpreter</span>
+      </div>
+    </div>
+  </div></section>
+
+  <section><div class="row">
+    <div class="lbl">Phased plan</div>
+    <div>
+      <div class="phase"><div class="p">PHASE 1</div><div><b>Prove the loop.</b> One rider, single AI agent, per-rider memory, report + charts + Excel.</div></div>
+      <div class="phase"><div class="p">PHASE 2</div><div><b>Deepen.</b> Split into a team of specialist agents — rides, recharge, KYC, problems, behaviour.</div></div>
+      <div class="phase"><div class="p">PHASE 3</div><div><b>Broaden.</b> Fleet-wide memory for company patterns (problem stations, drop-offs), with privacy safeguards.</div></div>
+    </div>
+  </div></section>
+
+  <section><div class="row">
+    <div class="lbl">The ask</div>
+    <div><ul>
+      <li>Approve <b style="color:var(--high)">Phase 1</b> as a focused, fast-to-value lighthouse.</li>
+      <li>Grant access to <b class="mono">Bedrock</b>, <b class="mono">AgentCore</b>, and an S3 bucket.</li>
+      <li>Confirm the <code class="mono">user_hash → user_id</code> lookup and the approved data-pull path.</li>
+    </ul></div>
+  </div></section>
+
+  <section><div class="row">
+    <div class="lbl">Full analysis</div>
+    <div class="links" id="links">
+      <a href="#" data-k="arch">① Project &amp; Architecture</a>
+      <a href="#" data-k="dict">② Parameter Dictionary</a>
+      <a href="#" data-k="cases">③ Use-Case Catalog</a>
+    </div>
+  </div></section>
+
+  <footer><div>Requirements analysis · Yulu server event logs · prepared for review. Companion documents linked above.</div></footer>
+</main>
+<script>
+  // companion artifact URLs (filled at publish time)
+  var URLS={
+    arch:"https://claude.ai/code/artifact/c7f86db1-8af4-4a46-9432-494cc5b7a135",
+    dict:"https://claude.ai/code/artifact/a2023e28-d79f-41f8-b89a-4958a93a93a8",
+    cases:"https://claude.ai/code/artifact/5d975c5c-5d80-4a9d-b523-433f08d85d1d"
+  };
+  document.querySelectorAll('#links a').forEach(function(a){
+    var u=URLS[a.dataset.k]; if(u&&u.indexOf('__')<0){a.href=u;a.target="_blank";a.rel="noopener";}
+    else{a.style.opacity=.5;}
+  });
+</script>

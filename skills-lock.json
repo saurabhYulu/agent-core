@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "aws-mcp-setup": {
+      "source": "aws-samples/sample-agent-skills-for-builders",
+      "sourceType": "github",
+      "skillPath": "skills/aws-mcp-setup/SKILL.md",
+      "computedHash": "7275f8ceaca1c855aa779e6d5b2d472b1ba0bf88654b0b126f08c84d17b22c6f"
+    }
+  }
+}

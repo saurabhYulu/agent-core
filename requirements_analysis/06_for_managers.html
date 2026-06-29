@@ -1,0 +1,260 @@
+<title>What's Actually Achievable — Rider 360° for Managers</title>
+<style>
+  :root{--ground:#06090B;--panel:#0C1311;--panel2:#0E1815;--line:#16221E;--line2:#1F302A;
+  --body:#A7BAB2;--high:#E4EFEA;--dim:#6B807A;--neon:#39FF8B;--soft:#7CFFC4;--fill:#12231B;
+  --cyan:#54D8FF;--amber:#FFB454;--red:#FF5C6C;
+  --mono:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--maxw:980px;}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans);font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  h1{color:var(--high);font-size:clamp(2rem,5.2vw,3.4rem);letter-spacing:-.03em;margin:0;line-height:1.05;text-wrap:balance}
+  h1 .g{color:var(--neon);text-shadow:0 0 30px rgba(57,255,139,.4)}
+  h2{color:var(--high);font-size:clamp(1.4rem,3vw,2rem);margin:0;letter-spacing:-.01em;text-wrap:balance}
+  h3{color:var(--high);font-size:1.08rem;margin:0}
+  p{margin:0}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--neon)}
+  .lead{font-size:clamp(1.05rem,1.8vw,1.3rem);color:var(--high);max-width:60ch}
+  .small{font-size:.86rem;color:var(--dim)}
+  header{padding:100px 0 26px}
+  .tag{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neon);border:1px solid var(--line2);background:rgba(18,35,27,.45);padding:7px 13px;border-radius:100px}
+  .blink{width:7px;height:7px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon);animation:bl 1.6s infinite}
+  @keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+  header h1{margin:24px 0 0} header .lead{margin-top:22px}
+  section{padding:clamp(50px,7vw,86px) 0;border-top:1px solid var(--line)}
+  .sec-head{display:grid;gap:12px;margin-bottom:34px;max-width:62ch}
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  /* status pills */
+  .s{font-family:var(--mono);font-size:.64rem;letter-spacing:.03em;padding:3px 9px;border-radius:100px;border:1px solid;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+  .s.ok{color:var(--neon);border-color:rgba(57,255,139,.4);background:rgba(57,255,139,.07)}
+  .s.cond{color:var(--amber);border-color:rgba(255,180,84,.4);background:rgba(255,180,84,.07)}
+  .s.no{color:var(--red);border-color:rgba(255,92,108,.4);background:rgba(255,92,108,.07)}
+
+  /* legend */
+  .legend{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+  .legend .li{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 16px;flex:1;min-width:230px}
+  .legend .li .tx{font-size:.84rem}
+  .legend .li b{color:var(--high)}
+
+  /* question rows */
+  .qs{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .q{background:var(--panel);padding:20px 22px;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:start;transition:background .25s}
+  .q:hover{background:var(--panel2)}
+  .q .qt{color:var(--high);font-size:1.04rem;font-weight:550}
+  .q .qa{font-size:.92rem;margin-top:5px;color:var(--body)}
+  .q .st{padding-top:3px}
+
+  /* theme cards */
+  .themes{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .theme{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.3s}
+  .theme:hover{border-color:var(--line2);transform:translateY(-3px);box-shadow:0 16px 44px rgba(0,0,0,.4)}
+  .theme .ic{width:36px;height:36px;margin-bottom:14px}
+  .theme h3{margin-bottom:4px}
+  .theme .who{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+  .theme ul{list-style:none;padding:0;margin:6px 0 0;display:grid;gap:12px}
+  .theme li{display:grid;grid-template-columns:1fr auto;gap:10px;font-size:.93rem;align-items:start}
+  .theme li .lt{display:grid;grid-template-columns:auto 1fr;gap:9px}
+  .theme li .lt::before{content:"›";color:var(--dim);font-family:var(--mono);font-weight:700;line-height:1.4}
+
+  /* unlock section */
+  .unlock{display:grid;gap:14px}
+  .u{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+  .u .n{font-family:var(--mono);font-size:1.3rem;color:var(--neon);font-variant-numeric:tabular-nums;line-height:1}
+  .u h3{margin-bottom:5px}.u p{font-size:.93rem}
+  .u .unlocks{font-family:var(--mono);font-size:.74rem;color:var(--soft);margin-top:9px}
+
+  /* story */
+  .story{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px;max-width:760px}
+  .story .day{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--neon);margin:18px 0 8px}
+  .story .day:first-child{margin-top:0}
+  .story p{font-size:1rem;color:var(--high)}.story .flag{color:var(--amber)}
+
+  .bottom{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line2);border-radius:18px;padding:32px}
+  footer{border-top:1px solid var(--line);padding:40px 0 72px;color:var(--dim);font-size:.84rem}
+  @media(max-width:720px){.themes.g2{grid-template-columns:1fr}.q{grid-template-columns:1fr}.theme li{grid-template-columns:1fr}.u{grid-template-columns:1fr;gap:8px}}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}*{animation:none!important}}
+</style>
+
+<main>
+  <header class="wrap">
+    <span class="tag"><span class="blink"></span> Feasibility check · verified against our real data</span>
+    <h1>What we can <span class="g">actually</span> find out — and what we can't yet.</h1>
+    <p class="lead">An honest read of every capability against the data we hold today. Most per-rider questions are ready now. A few need one more thing — and this page says exactly which, so nothing is over-promised.</p>
+    <div class="legend">
+      <div class="li"><span class="s ok">✓ Ready</span><span class="tx"><b>Works now</b> from the data &amp; details we already have.</span></div>
+      <div class="li"><span class="s cond">~ Needs one thing</span><span class="tx"><b>Achievable, with a named condition</b> (older history, a fleet-wide run, or pricing rules).</span></div>
+      <div class="li"><span class="s no">✕ Not yet</span><span class="tx"><b>Not possible</b> from the data we currently hold.</span></div>
+    </div>
+  </header>
+
+  <!-- REALITY CHECK -->
+  <section><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">The honest headline</span>
+      <h2>Three facts that decide what's possible</h2>
+    </div>
+    <div class="themes g2">
+      <div class="theme reveal">
+        <div class="who">fact 1 · how far back</div>
+        <h3>We only hold a recent window</h3>
+        <p style="margin-top:8px">Everything we've checked is the last few days of activity. So anything about <b style="color:var(--high)">why someone left weeks ago, loyalty, or lifetime value</b> isn't provable yet — it needs the database to keep older per-rider history. <span class="s cond" style="margin-top:8px">~ confirm history is retained</span></p>
+      </div>
+      <div class="theme reveal">
+        <div class="who">fact 2 · one rider vs all</div>
+        <h3>Single-rider now, fleet-wide later</h3>
+        <p style="margin-top:8px">Looking up one rider is ready. Spotting <b style="color:var(--high)">the worst stations or repeat-problem bikes across everyone</b> needs a run over all riders — a planned later phase, not a blocker. <span class="s cond" style="margin-top:8px">~ fleet-wide pass</span></p>
+      </div>
+      <div class="theme reveal">
+        <div class="who">fact 3 · what vs should</div>
+        <h3>We see what happened, not the rulebook</h3>
+        <p style="margin-top:8px">We can show <b style="color:var(--high)">what a rider was charged</b>. Saying whether it was the <i>right</i> amount, or what revenue was "lost," needs your <b style="color:var(--high)">pricing rules</b> added alongside. <span class="s cond" style="margin-top:8px">~ add pricing rules</span></p>
+      </div>
+      <div class="theme reveal">
+        <div class="who">the good news</div>
+        <h3>The rich details are confirmed present</h3>
+        <p style="margin-top:8px">Station, bike, exact location, amounts and battery levels are all in the data we already have — so the per-rider picture is detailed and real, not vague. <span class="s ok" style="margin-top:8px">✓ verified in the data</span></p>
+      </div>
+    </div>
+  </div></section>
+
+  <!-- ASK ANYTHING -->
+  <section><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Ask it about a customer</span>
+      <h2>Real questions — and whether we can answer them</h2>
+    </div>
+    <div class="qs">
+      <div class="q reveal"><div><div class="qt">"This customer says their swap failed and they were charged — what happened?"</div><div class="qa">We can show the swap, whether it worked, how long it took, where it broke, and the exact amount taken.</div></div><div class="st"><span class="s ok">✓ Ready</span></div></div>
+      <div class="q reveal"><div><div class="qt">"Why did this rider stop using us last week?"</div><div class="qa">Needs activity from further back than the window we hold today.</div></div><div class="st"><span class="s cond">~ Needs history</span></div></div>
+      <div class="q reveal"><div><div class="qt">"Did this new user reach their first ride?"</div><div class="qa">Yes within the window. Proving it was their <i>very first ever</i> needs older history.</div></div><div class="st"><span class="s ok">✓ Ready*</span></div></div>
+      <div class="q reveal"><div><div class="qt">"Is this complaint genuine?"</div><div class="qa">For recent events, we check the real timeline against the claim — facts, not guesswork.</div></div><div class="st"><span class="s ok">✓ Ready</span></div></div>
+    </div>
+  </div></section>
+
+  <!-- THEMES with per-item status -->
+  <section><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">What you can analyse</span>
+      <h2>Each capability, honestly tagged</h2>
+    </div>
+    <div class="themes g2">
+
+      <div class="theme reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        <h3>Understand any single rider</h3><div class="who">support · operations</div>
+        <ul>
+          <li><span class="lt"><span>What they did each day — rides, swaps, sign-up, plan, payments</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Whether each thing worked or failed, and how long it took</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>The exact amount they were charged</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Whether the charge was the <i>correct</i> amount</span></span><span class="s cond">~ rules</span></li>
+          <li><span class="lt"><span>Exactly where they got stuck or gave up</span></span><span class="s ok">✓</span></li>
+        </ul>
+      </div>
+
+      <div class="theme reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><path d="M3 17 9 11l4 4 8-8"/><path d="M14 7h7v7"/></svg>
+        <h3>See where riders get stuck</h3><div class="who">product · experience</div>
+        <ul>
+          <li><span class="lt"><span>Where new users drop off before their first ride</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>How often a bike won't unlock or a ride won't end</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>How often a swap fails — and at which step</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>When a frustrated rider gives up and contacts support</span></span><span class="s ok">✓</span></li>
+        </ul>
+      </div>
+
+      <div class="theme reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.5 9.5h4a1.8 1.8 0 0 1 0 3.6h-3a1.8 1.8 0 0 0 0 3.6h4"/></svg>
+        <h3>Protect your revenue</h3><div class="who">finance · business</div>
+        <ul>
+          <li><span class="lt"><span>Failed payments that block riders from spending</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>How many penalties &amp; refunds happen</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Rides that look uncharged / "lost revenue" / fair penalties</span></span><span class="s cond">~ rules</span></li>
+          <li><span class="lt"><span>Which riders are about to buy or renew a plan</span></span><span class="s cond">~ expiry data</span></li>
+        </ul>
+      </div>
+
+      <div class="theme reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><path d="M12 2 4 6v6c0 5 3.5 8 8 10 4.5-2 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg>
+        <h3>Keep the fleet healthy</h3><div class="who">operations · field teams</div>
+        <ul>
+          <li><span class="lt"><span>Whether one rider parked outside an allowed zone</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Which swap stations frustrate the most riders</span></span><span class="s cond">~ fleet pass</span></li>
+          <li><span class="lt"><span>Which bikes keep breaking across riders</span></span><span class="s cond">~ fleet pass</span></li>
+          <li><span class="lt"><span>Areas where riders can't find a bike</span></span><span class="s cond">~ fleet pass</span></li>
+        </ul>
+      </div>
+
+      <div class="theme reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 4v5h5"/><path d="M12 8v4l3 2"/></svg>
+        <h3>Grow and keep customers</h3><div class="who">marketing · retention</div>
+        <ul>
+          <li><span class="lt"><span>Reward good behaviour (self-service swaps, tidy parking)</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Riders showing early signs of leaving</span></span><span class="s cond">~ history</span></li>
+          <li><span class="lt"><span>Your most valuable, most loyal riders</span></span><span class="s cond">~ history</span></li>
+          <li><span class="lt"><span>Whether your offers and nudges actually work</span></span><span class="s cond">~ partial</span></li>
+        </ul>
+      </div>
+
+      <div class="theme reveal">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg>
+        <h3>Get ahead of problems</h3><div class="who">support · product</div>
+        <ul>
+          <li><span class="lt"><span>Spot a rider about to run out of charge → point to a swap</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Know the likely reason before a support call connects</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Step in when someone is clearly having a bad experience</span></span><span class="s ok">✓</span></li>
+          <li><span class="lt"><span>Reach a rider with a renewal offer at the right moment</span></span><span class="s cond">~ expiry data</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div></section>
+
+  <!-- WHAT UNLOCKS THE REST -->
+  <section><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Closing the gap</span>
+      <h2>Three things unlock almost everything tagged "~"</h2>
+    </div>
+    <div class="unlock">
+      <div class="u reveal"><div class="n">1</div><div><h3>Confirm older history is kept</h3><p>If the database retains more than a few days of per-rider activity, everything about leaving, loyalty and lifetime value opens up.</p><div class="unlocks">unlocks → churn signals · loyalty · lifetime value · "why they left"</div></div></div>
+      <div class="u reveal"><div class="n">2</div><div><h3>Run it across all riders (a later phase)</h3><p>The single-rider lookup ships first; a periodic run over everyone turns it into fleet-wide intelligence.</p><div class="unlocks">unlocks → worst stations · repeat-problem bikes · bike-shortage areas</div></div></div>
+      <div class="u reveal"><div class="n">3</div><div><h3>Add your pricing &amp; penalty rules</h3><p>With the rulebook alongside the activity, "what was charged" becomes "was it correct, and what did we lose."</p><div class="unlocks">unlocks → correct-charge checks · revenue leakage · fair-penalty audit</div></div></div>
+    </div>
+  </div></section>
+
+  <!-- STORY (this is real-shaped, all ✓) -->
+  <section><div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">What a "ready now" answer looks like</span>
+      <h2>A rider's three days, in plain English</h2>
+      <p class="small">Everything in this example is in the ✓ Ready category — built only from what we already hold.</p>
+    </div>
+    <div class="story reveal">
+      <div class="day">Day 1</div>
+      <p>Two smooth rides — morning and evening. One battery swap worked perfectly. A second <span class="flag">failed once at the station</span> but succeeded on a retry minutes later.</p>
+      <div class="day">Day 2</div>
+      <p>Finished identity verification and bought a monthly plan — both first try. Later, a ride <span class="flag">ended outside an allowed parking zone</span>, and twice a bike <span class="flag">wouldn't unlock</span>, so they contacted support.</p>
+      <div class="day">Day 3</div>
+      <p>Back to a normal commute and a quick self-service swap. By evening their battery was running low and they began looking for a swap station.</p>
+      <p style="margin-top:18px;color:var(--soft)"><b>What we'd do next:</b> low on charge and drifting from their usual area — point them to the nearest working swap station before they get stranded.</p>
+    </div>
+  </div></section>
+
+  <!-- BOTTOM -->
+  <section style="border-bottom:1px solid var(--line)"><div class="wrap">
+    <div class="bottom reveal">
+      <span class="eyebrow">The honest bottom line</span>
+      <h2 style="margin:12px 0 14px">Most of the value is ready today</h2>
+      <p class="lead">The full per-rider picture — what happened, what failed, what was charged, where they got stuck, and what they'll likely need next — works now from the data we hold. The business-wide and historical views are within reach the moment we confirm history, run it fleet-wide, and add the pricing rules. Nothing here is over-promised.</p>
+    </div>
+  </div></section>
+
+  <footer class="wrap">Rider 360° · feasibility check for decision-makers · verified against the data currently held (a recent activity window). Tags reflect what is provable today, not what is theoretically possible.</footer>
+</main>
+<script>
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+</script>

@@ -1,0 +1,291 @@
+<title>Journey Reconstruction — Rider 360°</title>
+<style>
+  :root{--ground:#06090B;--panel:#0C1311;--panel2:#0E1815;--line:#16221E;--line2:#1F302A;
+  --body:#9FB4AC;--high:#D7E5DF;--dim:#6B807A;--neon:#39FF8B;--soft:#7CFFC4;--fill:#12231B;
+  --amber:#FFB454;--red:#FF5C6C;--cyan:#54D8FF;--violet:#9D8CFF;
+  --mono:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  h1{color:var(--high);font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:-.03em;margin:0;line-height:1.04;text-wrap:balance}
+  h1 .g{color:var(--neon);text-shadow:0 0 26px rgba(57,255,139,.4)}
+  h2{color:var(--high);font-size:1.2rem;margin:0}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--neon)}
+  .mono{font-family:var(--mono)} .dim{color:var(--dim)}
+  header{padding:80px 0 18px}
+  header p{max-width:62ch;margin:16px 0 0;color:var(--high)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .sec-head{margin-bottom:24px;max-width:64ch;display:grid;gap:10px}
+
+  /* pipeline hero */
+  .pipe{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px;overflow-x:auto}
+  .pipe svg{display:block;min-width:760px;width:100%;height:auto}
+
+  /* timeline */
+  .legend{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 18px;font-family:var(--mono);font-size:.74rem}
+  .legend span{display:inline-flex;align-items:center;gap:7px;color:var(--body)}
+  .legend i{width:11px;height:11px;border-radius:3px;display:inline-block}
+  .days{display:grid;gap:14px}
+  .day{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .day .dl{font-family:var(--mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+  .tl{position:relative;width:100%}
+  .tl svg{display:block;width:100%;height:74px;overflow:visible}
+  .seg{cursor:pointer;transition:filter .2s, opacity .2s}
+  .seg:hover{filter:brightness(1.25)}
+  .seg.dim{opacity:.35}
+  .tip{position:fixed;z-index:30;pointer-events:none;background:var(--panel2);border:1px solid var(--line2);
+    border-radius:9px;padding:9px 12px;font-size:.8rem;color:var(--high);opacity:0;transform:translateY(4px);
+    transition:opacity .15s, transform .15s;max-width:240px;box-shadow:0 12px 30px rgba(0,0,0,.5)}
+  .tip.on{opacity:1;transform:none}
+  .tip .t{font-family:var(--mono);font-size:.72rem;color:var(--neon)}
+
+  /* detail */
+  .detail{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line2);
+    border-radius:16px;padding:22px;min-height:200px}
+  .detail .dh{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .detail h2{letter-spacing:-.01em}
+  .badge{font-family:var(--mono);font-size:.72rem;padding:4px 11px;border-radius:100px;border:1px solid}
+  .badge.ok{color:var(--neon);border-color:rgba(57,255,139,.4);background:rgba(57,255,139,.08)}
+  .badge.fail{color:var(--red);border-color:rgba(255,92,108,.4);background:rgba(255,92,108,.08)}
+  .badge.warn{color:var(--amber);border-color:rgba(255,180,84,.4);background:rgba(255,180,84,.08)}
+  .meta{display:flex;gap:22px;flex-wrap:wrap;margin:16px 0 4px;font-family:var(--mono);font-size:.82rem}
+  .meta .k{color:var(--dim);font-size:.7rem;display:block;margin-bottom:2px}
+  .meta .v{color:var(--high);font-variant-numeric:tabular-nums}
+  .steps{display:flex;align-items:center;gap:0;flex-wrap:wrap;margin-top:20px}
+  .step{display:flex;align-items:center}
+  .step .node{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:84px}
+  .step .dot{width:15px;height:15px;border-radius:50%;background:var(--line2);border:2px solid var(--line2);transition:.4s}
+  .step.on .dot{background:var(--neon);border-color:var(--neon);box-shadow:0 0 12px var(--neon)}
+  .step.bad .dot{background:var(--red);border-color:var(--red);box-shadow:0 0 12px var(--red)}
+  .step .lbl{font-family:var(--mono);font-size:.66rem;color:var(--dim);text-align:center;max-width:84px;line-height:1.3}
+  .step.on .lbl{color:var(--soft)} .step.bad .lbl{color:var(--red)}
+  .step .conn{width:34px;height:2px;background:var(--line2);transition:.4s;margin-bottom:22px}
+  .step.on .conn{background:var(--neon)}
+  .detail .note{margin-top:18px;font-size:.86rem;color:var(--body);border-left:2px solid var(--neon);padding-left:14px}
+  .detail .note b{color:var(--high)}
+
+  .predict{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;
+    display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
+  .predict .ic{width:42px;height:42px}
+  .predict .kw{font-family:var(--mono);color:var(--neon)}
+  footer{border-top:1px solid var(--line);margin-top:24px;padding:32px 0 64px;color:var(--dim);font-size:.82rem}
+  .hint{font-family:var(--mono);font-size:.74rem;color:var(--dim);margin-top:10px}
+  @media(max-width:600px){.meta{gap:14px}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+
+<main class="wrap">
+  <header>
+    <span class="eyebrow">Requirements Analysis · 05</span>
+    <h1>From 30,000 events to <span class="g">one readable day</span></h1>
+    <p>How the flow engine collapses a rider's raw event stream into a handful of sessions you can actually read — then the agents explain each one. Tap any block on the timeline to see the events behind it.</p>
+  </header>
+
+  <!-- PIPELINE HERO -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">The reducer</span>
+      <h2>Raw stream → sessions</h2>
+    </div>
+    <div class="pipe">
+      <svg viewBox="0 0 880 220" role="img" aria-label="Animated pipeline: many raw events funnel into a few sessions">
+        <defs>
+          <linearGradient id="fun" x1="0" x2="1"><stop offset="0" stop-color="#12231B"/><stop offset="1" stop-color="#0E1815"/></linearGradient>
+          <radialGradient id="core"><stop offset="0" stop-color="#7CFFC4"/><stop offset="1" stop-color="#39FF8B" stop-opacity="0"/></radialGradient>
+        </defs>
+        <!-- funnel -->
+        <path d="M360 50 L520 50 L470 110 L470 150 L410 150 L410 110 Z" fill="url(#fun)" stroke="#1F302A"/>
+        <circle cx="440" cy="100" r="34" fill="url(#core)">
+          <animate attributeName="r" values="26;36;26" dur="2.4s" repeatCount="indefinite"/>
+        </circle>
+        <text x="440" y="180" text-anchor="middle" fill="#6B807A" font-family="var(--mono)" font-size="11">flow engine</text>
+        <!-- raw swarm (left) generated by JS -->
+        <g id="swarm"></g>
+        <!-- session blocks (right) -->
+        <g id="blocks"></g>
+        <text x="120" y="30" text-anchor="middle" fill="#6B807A" font-family="var(--mono)" font-size="11">~30,000 raw events</text>
+        <text x="730" y="30" text-anchor="middle" fill="#6B807A" font-family="var(--mono)" font-size="11">12 sessions</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">The 3-day timeline</span>
+      <h2>One rider · reconstructed</h2>
+    </div>
+    <div class="legend" id="legend"></div>
+    <div class="days" id="days"></div>
+    <p class="hint">↑ tap a block to inspect its events · 06:00 — 22:00 each day</p>
+  </section>
+
+  <!-- DETAIL -->
+  <section>
+    <div class="detail" id="detail"><p class="dim">Select a session above to reconstruct its event sequence.</p></div>
+  </section>
+
+  <!-- PREDICT -->
+  <section style="border-bottom:1px solid var(--line)">
+    <div class="predict">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#39FF8B" stroke-width="1.5"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M19 5l-3 3M8 16l-3 3"/><circle cx="12" cy="12" r="3.2"/></svg>
+      <div>
+        <h2 style="font-size:1.05rem">Predicted next need</h2>
+        <p style="margin-top:6px">End of day 3: remaining range <b class="mono" style="color:var(--high)">4.2 km</b> and drifting from the usual zone → the rider most likely wants a <span class="kw">battery / swap</span>. Surface the nearest working station before they ask.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>Synthetic but realistic reconstruction for illustration · session model mirrors the real event lifecycle (STARTED → SUCCESS / FAILED). Companion: 01 Project &amp; Architecture · 03 Use-Case Catalog.</footer>
+</main>
+
+<div class="tip" id="tip"></div>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var SVGNS="http://www.w3.org/2000/svg";
+
+/* ---- session data ---- */
+var TYPES={
+  ride:{c:"#54D8FF",label:"Ride"}, swap:{c:"#39FF8B",label:"Battery swap"},
+  kyc:{c:"#9D8CFF",label:"KYC"}, plan:{c:"#7CFFC4",label:"Plan / payment"},
+  problem:{c:"#FF5C6C",label:"Problem"}
+};
+// startMin from 06:00, dur in min
+var DATA=[
+ {day:"Day 1 · Mon",rows:[
+   {t:"ride",s:132,d:18,o:"ok",title:"Quick ride",dur:"18 min",ev:842,steps:["UNLOCK","BLE CONNECT","RIDE START","RIDE END","LOCK"],note:"Clean ride. Unlocked over BLE, ended inside zone, bike locked first try."},
+   {t:"swap",s:150,d:4,o:"ok",title:"DIY self-swap · stn 356",dur:"3m 12s",ev:88,steps:["REQ CREATED","BEACON","SEAT OPEN","BATTERY OUT/IN","SEAT CLOSE","SUCCESS"],note:"Self-swap succeeded. Old pack SoC 28%, new pack 98%. ₹0 charged."},
+   {t:"ride",s:760,d:22,o:"ok",title:"Evening ride",dur:"22 min",ev:1010,steps:["UNLOCK","BLE CONNECT","RIDE START","RIDE END","LOCK"],note:"Commute pattern — second ride of the day, ~7pm."},
+   {t:"swap",s:785,d:6,o:"fail",title:"Assisted swap · retry",dur:"6 min",ev:120,failAt:3,steps:["REQ CREATED","BEACON","SEAT OPEN","SEAT CLOSE","SUCCESS"],note:"First attempt FAILED at seat-close, then succeeded on retry 3 min later. Flagged station 356 to ops."}
+ ]},
+ {day:"Day 2 · Tue",rows:[
+   {t:"kyc",s:180,d:12,o:"ok",title:"KYC verification",dur:"~12 min wait",ev:34,steps:["STATUS SCREEN","ID UPLOAD","SUBMIT","AUTO-VERIFIED"],note:"Identity auto-verified on first submit — no manual review needed."},
+   {t:"plan",s:195,d:5,o:"ok",title:"GM plan purchase",dur:"under 5 min",ev:46,steps:["SELECT PLAN","DURATION","PAY NOW","SUCCESS"],note:"Bought a GoMile monthly plan. Payment succeeded first try."},
+   {t:"ride",s:440,d:26,o:"warn",title:"Ride · ended out-of-zone",dur:"26 min",ev:1180,failAt:3,steps:["UNLOCK","RIDE START","RIDE END","OUT-OF-ZONE","FORCE LOCK"],note:"Ended outside a valid zone → out-of-zone penalty path. Bike force-locked by server."},
+   {t:"problem",s:470,d:8,o:"fail",title:"Unlock failures → support",dur:"8 min",ev:96,failAt:1,steps:["UNLOCK TAP","SERVER UNLOCK","FAILED ×2","OPEN SUPPORT"],note:"Two server-unlock failures with no ride started, then the rider opened support. Classic frustration arc."}
+ ]},
+ {day:"Day 3 · Wed",rows:[
+   {t:"ride",s:125,d:16,o:"ok",title:"Morning ride",dur:"16 min",ev:790,steps:["UNLOCK","BLE CONNECT","RIDE START","RIDE END","LOCK"],note:"Back to normal commute rhythm."},
+   {t:"swap",s:145,d:3,o:"ok",title:"DIY self-swap",dur:"2m 50s",ev:80,steps:["REQ CREATED","BEACON","SEAT OPEN","BATTERY OUT/IN","SEAT CLOSE","SUCCESS"],note:"Fast clean self-swap. Rider now prefers DIY — reward candidate."},
+   {t:"problem",s:600,d:4,o:"warn",title:"Low-battery alert",dur:"shown",ev:22,failAt:99,steps:["LOW-BATT POPUP","NAVIGATE TO SWAP"],note:"Remaining range dropped to 4.2 km. Rider tapped navigate — predicts a swap need."}
+ ]}
+];
+
+/* ---- pipeline hero swarm + blocks ---- */
+var swarm=document.getElementById('swarm'), blocks=document.getElementById('blocks');
+if(!reduce){
+  for(var i=0;i<26;i++){
+    var c=document.createElementNS(SVGNS,'circle');
+    c.setAttribute('r',2.2); c.setAttribute('fill', i%4? '#39FF8B':'#54D8FF');
+    c.setAttribute('opacity',.85);
+    var y0=40+Math.random()*120, dur=(1.6+Math.random()*1.6);
+    var am=document.createElementNS(SVGNS,'animateMotion');
+    am.setAttribute('dur',dur+'s'); am.setAttribute('repeatCount','indefinite');
+    am.setAttribute('begin',(Math.random()*2)+'s');
+    am.setAttribute('path','M'+(20+Math.random()*40)+' '+y0+' Q 320 '+y0+' 440 100');
+    var fade=document.createElementNS(SVGNS,'animate');
+    fade.setAttribute('attributeName','opacity'); fade.setAttribute('values','0;.9;.9;0');
+    fade.setAttribute('dur',dur+'s'); fade.setAttribute('repeatCount','indefinite');
+    fade.setAttribute('begin',am.getAttribute('begin'));
+    c.appendChild(am); c.appendChild(fade); swarm.appendChild(c);
+  }
+}
+var bcols=['#54D8FF','#39FF8B','#7CFFC4','#FF5C6C'];
+for(var b=0;b<4;b++){
+  var r=document.createElementNS(SVGNS,'rect');
+  r.setAttribute('x',640); r.setAttribute('y',46+b*30); r.setAttribute('width',150);
+  r.setAttribute('height',20); r.setAttribute('rx',5); r.setAttribute('fill','#0E1815');
+  r.setAttribute('stroke',bcols[b]); r.setAttribute('stroke-width',1.2); r.setAttribute('opacity',0);
+  if(!reduce){var an=document.createElementNS(SVGNS,'animate');
+    an.setAttribute('attributeName','opacity'); an.setAttribute('values','0;1');
+    an.setAttribute('dur','.5s'); an.setAttribute('begin',(0.6+b*0.35)+'s'); an.setAttribute('fill','freeze');
+    r.appendChild(an);} else r.setAttribute('opacity',1);
+  blocks.appendChild(r);
+}
+
+/* ---- legend ---- */
+var lg=document.getElementById('legend');
+Object.keys(TYPES).forEach(function(k){
+  var s=document.createElement('span');
+  s.innerHTML='<i style="background:'+TYPES[k].c+'"></i>'+TYPES[k].label;
+  lg.appendChild(s);
+});
+
+/* ---- timeline ---- */
+var DAYSTART=360, DAYEND=1320, span=DAYEND-DAYSTART; // 06:00..22:00 in min
+var daysEl=document.getElementById('days');
+var tip=document.getElementById('tip');
+function fmt(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm;}
+
+DATA.forEach(function(day,di){
+  var wrap=document.createElement('div'); wrap.className='day';
+  wrap.innerHTML='<div class="dl">'+day.day+'</div>';
+  var holder=document.createElement('div'); holder.className='tl';
+  var svg=document.createElementNS(SVGNS,'svg'); svg.setAttribute('viewBox','0 0 1000 74');
+  svg.setAttribute('preserveAspectRatio','none');
+  // axis
+  var ax=document.createElementNS(SVGNS,'line');
+  ax.setAttribute('x1',0);ax.setAttribute('x2',1000);ax.setAttribute('y1',54);ax.setAttribute('y2',54);
+  ax.setAttribute('stroke','#1F302A');ax.setAttribute('stroke-width',1); svg.appendChild(ax);
+  // hour ticks every 4h
+  for(var h=360;h<=1320;h+=240){
+    var x=(h-DAYSTART)/span*1000;
+    var tk=document.createElementNS(SVGNS,'text'); tk.setAttribute('x',x);tk.setAttribute('y',70);
+    tk.setAttribute('fill','#3a4a44');tk.setAttribute('font-size',9);tk.setAttribute('font-family','var(--mono)');
+    tk.setAttribute('text-anchor','middle'); tk.textContent=fmt(h); svg.appendChild(tk);
+  }
+  day.rows.forEach(function(r,ri){
+    var x=(r.s-DAYSTART)/span*1000, w=Math.max(r.d/span*1000,16);
+    var g=document.createElementNS(SVGNS,'rect');
+    g.setAttribute('x',x);g.setAttribute('y',16);g.setAttribute('height',30);
+    g.setAttribute('rx',6);g.setAttribute('fill',TYPES[r.t].c);
+    g.setAttribute('class','seg'); g.setAttribute('opacity',r.o==='fail'?'.9':'.82');
+    if(r.o==='fail'){g.setAttribute('stroke','#FF5C6C');g.setAttribute('stroke-width',1.4);}
+    // animate width
+    if(!reduce){g.setAttribute('width',0);
+      var aw=document.createElementNS(SVGNS,'animate'); aw.setAttribute('attributeName','width');
+      aw.setAttribute('from',0);aw.setAttribute('to',w);aw.setAttribute('dur','.6s');
+      aw.setAttribute('begin',(0.15*ri+0.2*di)+'s');aw.setAttribute('fill','freeze');
+      aw.setAttribute('calcMode','spline');aw.setAttribute('keySplines','.2 .7 .2 1');aw.setAttribute('keyTimes','0;1');
+      g.appendChild(aw);} else g.setAttribute('width',w);
+    g.addEventListener('mouseenter',function(e){ tip.classList.add('on');
+      tip.innerHTML='<span class="t">'+r.title+'</span><br>'+fmt(r.s)+' · '+r.dur+' · '+r.ev+' events';});
+    g.addEventListener('mousemove',function(e){ tip.style.left=(e.clientX+14)+'px'; tip.style.top=(e.clientY+14)+'px';});
+    g.addEventListener('mouseleave',function(){ tip.classList.remove('on');});
+    g.addEventListener('click',function(){ select(r);
+      document.querySelectorAll('.seg').forEach(function(s){s.classList.add('dim');}); g.classList.remove('dim');});
+    svg.appendChild(g);
+  });
+  holder.appendChild(svg); wrap.appendChild(holder); daysEl.appendChild(wrap);
+});
+
+/* ---- detail ---- */
+var detail=document.getElementById('detail');
+function select(r){
+  var bcl = r.o==='ok'?'ok':(r.o==='fail'?'fail':'warn');
+  var btxt = r.o==='ok'?'success':(r.o==='fail'?'had a failure':'needs attention');
+  var html='<div class="dh"><h2>'+r.title+'</h2><span class="badge '+bcl+'">'+btxt+'</span></div>'+
+    '<div class="meta"><div><span class="k">type</span><span class="v">'+TYPES[r.t].label+'</span></div>'+
+    '<div><span class="k">duration</span><span class="v">'+r.dur+'</span></div>'+
+    '<div><span class="k">raw events</span><span class="v">'+r.ev+'</span></div></div>'+
+    '<div class="steps" id="steps"></div>'+
+    '<div class="note">'+r.note+'</div>';
+  detail.innerHTML=html;
+  var steps=document.getElementById('steps');
+  r.steps.forEach(function(s,i){
+    var st=document.createElement('div'); st.className='step';
+    var bad = (r.failAt===i);
+    st.innerHTML=(i>0?'<div class="conn"></div>':'')+
+      '<div class="node"><div class="dot"></div><div class="lbl">'+s+'</div></div>';
+    steps.appendChild(st);
+    var delay = reduce?0:(220*i+150);
+    setTimeout(function(){ st.classList.add(bad?'bad':'on'); },delay);
+  });
+}
+// auto-select first session
+select(DATA[0].rows[0]);
+})();
+</script>

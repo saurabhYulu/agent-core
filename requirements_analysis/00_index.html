@@ -1,0 +1,245 @@
+<title>Requirements Analysis — Rider 360° Telemetry Intelligence</title>
+<style>
+  :root{--ground:#06090B;--panel:#0C1311;--panel2:#0E1815;--line:#16221E;--line2:#1F302A;
+  --body:#9FB4AC;--high:#D7E5DF;--dim:#6B807A;--neon:#39FF8B;--soft:#7CFFC4;--fill:#12231B;
+  --cyan:#54D8FF;--amber:#FFB454;--violet:#9D8CFF;
+  --mono:ui-monospace,"SF Mono","Cascadia Code",Menlo,Consolas,monospace;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--ground);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+  h1{color:var(--high);font-size:clamp(2.1rem,5vw,3.5rem);letter-spacing:-.03em;margin:0;line-height:1.02;text-wrap:balance}
+  h1 .g{color:var(--neon);text-shadow:0 0 30px rgba(57,255,139,.45)}
+  h2{color:var(--high)}
+  .eyebrow{font-family:var(--mono);font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--neon)}
+  .mono{font-family:var(--mono)} .dim{color:var(--dim)}
+
+  /* hero */
+  .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;
+    padding:84px 0 30px;min-height:84vh}
+  .tag{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--neon);border:1px solid var(--line2);background:rgba(18,35,27,.45);padding:7px 13px;border-radius:100px}
+  .blink{width:7px;height:7px;border-radius:50%;background:var(--neon);box-shadow:0 0 10px var(--neon);animation:bl 1.6s infinite}
+  @keyframes bl{0%,100%{opacity:1}50%{opacity:.25}}
+  .hero h1{margin:22px 0 0} .hero p{max-width:46ch;margin:18px 0 0;color:var(--high);font-size:1.05rem}
+  .stage{position:relative;width:100%;aspect-ratio:1/1;max-width:520px;margin:0 auto}
+  .stage svg{width:100%;height:100%;display:block}
+
+  .kpis{display:flex;gap:26px;flex-wrap:wrap;margin:28px 0 0}
+  .kpi .v{font-family:var(--mono);font-size:1.55rem;color:var(--neon);font-variant-numeric:tabular-nums;line-height:1}
+  .kpi .v.c{color:var(--cyan)} .kpi .k{font-size:.72rem;color:var(--dim);margin-top:6px}
+
+  .docs{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:8px 0 0}
+  .docs .sec-h{grid-column:1/-1;border-top:1px solid var(--line);padding-top:30px;margin-top:18px}
+  a.doc{display:block;text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.28s;position:relative;overflow:hidden}
+  a.doc:hover{border-color:var(--neon);transform:translateY(-3px);box-shadow:0 16px 44px rgba(0,0,0,.45)}
+  a.doc:focus-visible{outline:2px solid var(--neon);outline-offset:3px}
+  a.doc .no{font-family:var(--mono);font-size:.72rem;color:var(--dim);letter-spacing:.14em}
+  a.doc h2{font-size:1.14rem;margin:11px 0 7px;letter-spacing:-.01em}
+  a.doc p{font-size:.88rem;margin:0;color:var(--body)}
+  a.doc .go{font-family:var(--mono);font-size:.76rem;color:var(--neon);margin-top:14px;display:inline-flex;gap:8px}
+  a.doc.feature{grid-column:1/-1;background:linear-gradient(120deg,var(--panel2),var(--panel))}
+  a.doc .badge{position:absolute;top:16px;right:16px;font-family:var(--mono);font-size:.62rem;color:var(--soft);border:1px solid var(--line2);background:var(--fill);padding:3px 9px;border-radius:100px}
+
+  .files{margin:34px 0 0;padding:22px 0 0;border-top:1px solid var(--line)}
+  .files .h{font-family:var(--mono);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+  .files ul{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:7px;font-family:var(--mono);font-size:.82rem}
+  .files li span{color:var(--soft)}
+  footer{padding:34px 0 70px;color:var(--dim);font-size:.82rem}
+  @media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0;padding-top:64px}.stage{order:-1;max-width:380px}}
+  @media(max-width:600px){.docs{grid-template-columns:1fr}}
+  @media(prefers-reduced-motion:reduce){
+    [data-anim]{display:none}
+    .stage svg *{animation:none!important}
+    svg animate,svg animateTransform,svg animateMotion{display:none}
+  }
+</style>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="tag"><span class="blink"></span> Requirements Analysis · Yulu Server Event Logs</span>
+      <h1>Rider 360° — <span class="g">Telemetry Intelligence</span></h1>
+      <p>An agentic system that reads a rider's last three days of events, reconstructs what really happened, and predicts what they need next.</p>
+      <div class="kpis">
+        <div class="kpi"><div class="v">649M</div><div class="k">events analyzed</div></div>
+        <div class="kpi"><div class="v">196</div><div class="k">parameters decoded</div></div>
+        <div class="kpi"><div class="v">397</div><div class="k">analyses cataloged</div></div>
+        <div class="kpi"><div class="v c">324</div><div class="k">buildable today</div></div>
+      </div>
+    </div>
+
+    <!-- ===== animated SVG core ===== -->
+    <div class="stage">
+      <svg viewBox="0 0 600 600" role="img" aria-label="Animated telemetry intelligence core: rotating rings, orbiting nodes and data streaming into a pulsing centre">
+        <defs>
+          <radialGradient id="glow"><stop offset="0" stop-color="#39FF8B" stop-opacity=".55"/><stop offset="55%" stop-color="#39FF8B" stop-opacity=".08"/><stop offset="100%" stop-color="#39FF8B" stop-opacity="0"/></radialGradient>
+          <radialGradient id="coreg"><stop offset="0" stop-color="#CFFFE8"/><stop offset="45%" stop-color="#39FF8B"/><stop offset="100%" stop-color="#0B3322"/></radialGradient>
+          <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39FF8B" stop-opacity="0"/><stop offset="100%" stop-color="#39FF8B" stop-opacity=".35"/></linearGradient>
+          <linearGradient id="stream" x1="0" x2="1"><stop offset="0" stop-color="#54D8FF" stop-opacity="0"/><stop offset="1" stop-color="#54D8FF"/></linearGradient>
+        </defs>
+
+        <!-- ambient glow -->
+        <circle cx="300" cy="300" r="260" fill="url(#glow)">
+          <animate attributeName="r" values="240;275;240" dur="5s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values=".7;1;.7" dur="5s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- faint dotted grid rings -->
+        <g fill="none" stroke="#1F302A">
+          <circle cx="300" cy="300" r="90" stroke-dasharray="2 7"/>
+          <circle cx="300" cy="300" r="150" stroke-dasharray="2 9"/>
+          <circle cx="300" cy="300" r="210" stroke-dasharray="2 11"/>
+        </g>
+
+        <!-- radar sweep -->
+        <g>
+          <path d="M300 300 L300 70 A230 230 0 0 1 462 138 Z" fill="url(#sweep)" opacity=".5"/>
+          <animateTransform attributeName="transform" type="rotate" from="0 300 300" to="360 300 300" dur="6s" repeatCount="indefinite"/>
+        </g>
+
+        <!-- rotating ring 1 (cw) -->
+        <g>
+          <circle cx="300" cy="300" r="120" fill="none" stroke="#39FF8B" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="40 18"/>
+          <animateTransform attributeName="transform" type="rotate" from="0 300 300" to="360 300 300" dur="14s" repeatCount="indefinite"/>
+        </g>
+        <!-- rotating ring 2 (ccw) -->
+        <g>
+          <circle cx="300" cy="300" r="178" fill="none" stroke="#54D8FF" stroke-opacity=".4" stroke-width="1.3" stroke-dasharray="3 14"/>
+          <animateTransform attributeName="transform" type="rotate" from="360 300 300" to="0 300 300" dur="22s" repeatCount="indefinite"/>
+        </g>
+        <!-- rotating ring 3 (cw slow) -->
+        <g>
+          <circle cx="300" cy="300" r="232" fill="none" stroke="#1F302A" stroke-width="1" stroke-dasharray="60 26"/>
+          <animateTransform attributeName="transform" type="rotate" from="0 300 300" to="360 300 300" dur="40s" repeatCount="indefinite"/>
+        </g>
+
+        <!-- data stream connectors (nodes -> core) -->
+        <g fill="none" stroke="url(#stream)" stroke-width="1.4" stroke-opacity=".5">
+          <path id="s1" d="M300 90 C 320 180, 300 230, 300 300"/>
+          <path id="s2" d="M510 300 C 410 300, 360 300, 300 300"/>
+          <path id="s3" d="M300 510 C 280 420, 300 360, 300 300"/>
+          <path id="s4" d="M90 300 C 190 300, 250 300, 300 300"/>
+          <path id="s5" d="M447 153 C 380 230, 340 260, 300 300"/>
+          <path id="s6" d="M153 447 C 230 380, 270 340, 300 300"/>
+        </g>
+        <!-- particles + orbiting nodes injected by JS -->
+        <g id="particles"></g>
+        <g id="nodes"></g>
+
+        <!-- pulsing core -->
+        <circle cx="300" cy="300" r="46" fill="url(#coreg)">
+          <animate attributeName="r" values="42;50;42" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="300" cy="300" r="46" fill="none" stroke="#CFFFE8" stroke-width="1.5" stroke-opacity=".7">
+          <animate attributeName="r" values="46;78" dur="2.6s" repeatCount="indefinite"/>
+          <animate attributeName="stroke-opacity" values=".7;0" dur="2.6s" repeatCount="indefinite"/>
+        </circle>
+        <text x="300" y="296" text-anchor="middle" fill="#06241A" font-family="var(--mono)" font-size="15" font-weight="700">360°</text>
+        <text x="300" y="314" text-anchor="middle" fill="#0B3322" font-family="var(--mono)" font-size="8.5" letter-spacing="1">RIDER</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- documents -->
+  <div class="docs">
+    <div class="sec-h"><span class="eyebrow">The document set</span></div>
+    <a class="doc feature" id="d-arch" href="#"><span class="badge">animated</span>
+      <span class="no">01 — FLAGSHIP</span>
+      <h2>Project &amp; Architecture</h2>
+      <p>Vision, the agent harness, two-memory model, predictive intent, rewards engine, chat layer, and decoded vehicle telemetry — with animated diagrams.</p>
+      <span class="go">open →</span></a>
+    <a class="doc" id="d-dict" href="#">
+      <span class="no">02 — REFERENCE</span><h2>Parameter Data Dictionary</h2>
+      <p>196 parameters across 50 events — type, frequency, real ranges &amp; thresholds, with live search.</p>
+      <span class="go">open →</span></a>
+    <a class="doc" id="d-cases" href="#">
+      <span class="no">03 — CATALOG</span><h2>Use-Case Catalog</h2>
+      <p>397 analyses, filterable by data tier &amp; audience. 324 work today from event names alone.</p>
+      <span class="go">open →</span></a>
+    <a class="doc feature" id="d-journey" href="#"><span class="badge">interactive</span>
+      <span class="no">05 — INTERACTIVE</span><h2>Journey Reconstruction</h2>
+      <p>Watch 30,000 raw events collapse into one readable 3-day timeline. Tap any session to replay its event sequence.</p>
+      <span class="go">open →</span></a>
+    <a class="doc" id="d-exec" href="#"><span class="badge">for managers</span>
+      <span class="no">04 — EXECUTIVE</span><h2>Executive Brief</h2>
+      <p>The one-page pitch: problem, solution, proof, phased plan, and the ask. Built to share upward.</p>
+      <span class="go">open →</span></a>
+  </div>
+
+  <div class="files">
+    <div class="h">Source data &amp; scripts (in repo)</div>
+    <ul>
+      <li>› <span>extract_parameters.py</span> → parameter ranges &amp; telemetry interpretation</li>
+      <li>› <span>build_dictionary.py</span> · <span>build_usecases.py</span> → generate docs 02 &amp; 03</li>
+      <li>› <span>parameter_analysis.json</span> · <span>event_properties_repaired.json</span> → cleaned data</li>
+      <li>› <span>repair_event_json.py</span> → salvages truncated payloads (100% parseable)</li>
+    </ul>
+  </div>
+  <footer>Dark HUD identity · neon-green on near-black · grounded in the fleet-telemetry world it describes.</footer>
+</main>
+
+<script>
+(function(){
+var SVGNS="http://www.w3.org/2000/svg";
+var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// link cards
+var URLS={
+  "d-arch":"https://claude.ai/code/artifact/c7f86db1-8af4-4a46-9432-494cc5b7a135",
+  "d-dict":"https://claude.ai/code/artifact/a2023e28-d79f-41f8-b89a-4958a93a93a8",
+  "d-cases":"https://claude.ai/code/artifact/5d975c5c-5d80-4a9d-b523-433f08d85d1d",
+  "d-exec":"https://claude.ai/code/artifact/1fc5980f-c543-4d52-a4fa-7319caf5b6a1",
+  "d-journey":"https://claude.ai/code/artifact/47f008f1-60fb-4d30-a149-e8ad8922dc8b"
+};
+Object.keys(URLS).forEach(function(id){var a=document.getElementById(id);
+  if(a){a.href=URLS[id];a.target="_blank";a.rel="noopener";}});
+
+if(reduce) return;
+
+// orbiting nodes on the rings
+var nodes=document.getElementById('nodes');
+var orbits=[{r:120,n:3,dur:14,c:"#39FF8B"},{r:178,n:4,dur:22,dir:-1,c:"#54D8FF"},{r:232,n:5,dur:40,c:"#7CFFC4"}];
+orbits.forEach(function(o,oi){
+  var g=document.createElementNS(SVGNS,'g');
+  for(var i=0;i<o.n;i++){
+    var ang=(i/o.n)*Math.PI*2, x=300+Math.cos(ang)*o.r, y=300+Math.sin(ang)*o.r;
+    var c=document.createElementNS(SVGNS,'circle');
+    c.setAttribute('cx',x);c.setAttribute('cy',y);c.setAttribute('r',oi===0?4:3);
+    c.setAttribute('fill',o.c);c.setAttribute('filter','');
+    c.setAttribute('opacity',.9);
+    var pulse=document.createElementNS(SVGNS,'animate');
+    pulse.setAttribute('attributeName','r');pulse.setAttribute('values',(oi===0?'3.2;5;3.2':'2.2;3.6;2.2'));
+    pulse.setAttribute('dur',(1.8+i*0.3)+'s');pulse.setAttribute('repeatCount','indefinite');
+    c.appendChild(pulse); g.appendChild(c);
+  }
+  var rot=document.createElementNS(SVGNS,'animateTransform');
+  rot.setAttribute('attributeName','transform');rot.setAttribute('type','rotate');
+  var from=(o.dir<0?360:0), to=(o.dir<0?0:360);
+  rot.setAttribute('from',from+' 300 300');rot.setAttribute('to',to+' 300 300');
+  rot.setAttribute('dur',o.dur+'s');rot.setAttribute('repeatCount','indefinite');
+  g.appendChild(rot); nodes.appendChild(g);
+});
+
+// data particles flowing along connectors into the core
+var parts=document.getElementById('particles');
+var paths=['s1','s2','s3','s4','s5','s6'];
+paths.forEach(function(pid,pi){
+  for(var k=0;k<3;k++){
+    var c=document.createElementNS(SVGNS,'circle');
+    c.setAttribute('r',2.4);c.setAttribute('fill', pi%2?'#54D8FF':'#39FF8B');
+    c.setAttribute('filter','');
+    var am=document.createElementNS(SVGNS,'animateMotion');
+    am.setAttribute('dur',(2.4+pi*0.2)+'s');am.setAttribute('repeatCount','indefinite');
+    am.setAttribute('begin',(k*0.8+pi*0.15)+'s');am.setAttribute('rotate','auto');
+    var mp=document.createElementNS(SVGNS,'mpath');
+    mp.setAttributeNS('http://www.w3.org/1999/xlink','href','#'+pid);
+    mp.setAttribute('href','#'+pid); am.appendChild(mp);
+    var fade=document.createElementNS(SVGNS,'animate');
+    fade.setAttribute('attributeName','opacity');fade.setAttribute('values','0;1;1;0');
+    fade.setAttribute('dur',(2.4+pi*0.2)+'s');fade.setAttribute('repeatCount','indefinite');
+    fade.setAttribute('begin',(k*0.8+pi*0.15)+'s');
+    c.appendChild(am);c.appendChild(fade);parts.appendChild(c);
+  }
+});
+})();
+</script>

@@ -1,0 +1,8145 @@
+{
+ "events": {
+  "BATTERY-COUNT-INFO": {
+   "rows": 153,
+   "params": {
+    "battery_count_event.bike_name": {
+     "present": 153,
+     "pct": 100,
+     "type": "string",
+     "distinct": 92,
+     "samples": [
+      "5040633",
+      "5092123",
+      "5087670",
+      "5107366",
+      "5100776",
+      "5109342"
+     ],
+     "min": 3001176.0,
+     "max": 5116645.0,
+     "median": 5096418.0
+    },
+    "battery_count_event.getAvailableBatteryData_final": {
+     "present": 2,
+     "pct": 1,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "battery_count_event.getAvailableBatteryData_final[]#": {
+     "present": 151,
+     "pct": 99,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "battery_count_event.getAvailableBatteryData_initial[]#": {
+     "present": 153,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "battery_count_event.getAvailableBatteryData_initial[].charged_batteries": {
+     "present": 153,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "battery_count_event.getAvailableBatteryData_initial[].discharged_batteries": {
+     "present": 153,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "battery_count_event.getAvailableBatteryData_initial[].total_batteries": {
+     "present": 153,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "battery_count_event.latitude": {
+     "present": 153,
+     "pct": 100,
+     "type": "float",
+     "distinct": 118,
+     "samples": [
+      "19.2311917",
+      "19.05487",
+      "28.6395967",
+      "12.9983029",
+      "28.5639248",
+      "19.1251417"
+     ],
+     "min": 9.9843,
+     "max": 28.7216,
+     "median": 18.9706
+    },
+    "battery_count_event.longitude": {
+     "present": 153,
+     "pct": 100,
+     "type": "float",
+     "distinct": 117,
+     "samples": [
+      "72.8581017",
+      "72.8364637",
+      "77.4071517",
+      "77.6153984",
+      "77.3335414",
+      "72.8649967"
+     ],
+     "min": 72.8164,
+     "max": 88.3531,
+     "median": 77.4181
+    },
+    "battery_count_event.mre_bike": {
+     "present": 153,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "battery_count_event.ymax_id": {
+     "present": 153,
+     "pct": 100,
+     "type": "int",
+     "distinct": 75,
+     "samples": [
+      "518",
+      "374",
+      "957",
+      "761",
+      "777",
+      "748"
+     ],
+     "min": 147.0,
+     "max": 1092.0,
+     "median": 636.0
+    }
+   }
+  },
+  "BATTERY-TOKEN-ELIGIBILITY-DECISION": {
+   "rows": 46,
+   "params": {
+    "bike_name": {
+     "present": 46,
+     "pct": 100,
+     "type": "string",
+     "distinct": 46,
+     "samples": [
+      "5100776",
+      "5107366",
+      "5109342",
+      "5085510",
+      "5098113",
+      "5109741"
+     ],
+     "min": 5031767.0,
+     "max": 5116645.0,
+     "median": 5094496.0
+    },
+    "bike_remaining_mileage": {
+     "present": 45,
+     "pct": 98,
+     "type": "int",
+     "distinct": 43,
+     "samples": [
+      "14000",
+      "13000",
+      "18500",
+      "8800",
+      "6300",
+      "8100"
+     ],
+     "min": 2500.0,
+     "max": 21100.0,
+     "median": 11500.0
+    },
+    "is_free_swap": {
+     "present": 46,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "ping_duration": {
+     "present": 45,
+     "pct": 98,
+     "type": "int",
+     "distinct": 25,
+     "samples": [
+      "9",
+      "10",
+      "5",
+      "16",
+      "417",
+      "14"
+     ],
+     "min": 0.0,
+     "max": 3527.0,
+     "median": 12.0
+    },
+    "reservation_id": {
+     "present": 46,
+     "pct": 100,
+     "type": "int",
+     "distinct": 46,
+     "samples": [
+      "7844653",
+      "7886939",
+      "7580692",
+      "7015074",
+      "7864625",
+      "7743645"
+     ],
+     "min": 6209684.0,
+     "max": 7928421.0,
+     "median": 7826894.0
+    },
+    "token_id": {
+     "present": 46,
+     "pct": 100,
+     "type": "int",
+     "distinct": 46,
+     "samples": [
+      "56350509",
+      "56350507",
+      "56350510",
+      "56350508",
+      "56350506",
+      "56350504"
+     ],
+     "min": 56350465.0,
+     "max": 56350510.0,
+     "median": 56350487.5
+    },
+    "token_type_id": {
+     "present": 46,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "ymax_id": {
+     "present": 46,
+     "pct": 100,
+     "type": "int",
+     "distinct": 37,
+     "samples": [
+      "777",
+      "761",
+      "748",
+      "403",
+      "647",
+      "327"
+     ],
+     "min": 228.0,
+     "max": 1079.0,
+     "median": 636.5
+    }
+   }
+  },
+  "CONSUMPTION-SWAP-POWER-CAPTURE": {
+   "rows": 78,
+   "params": {
+    "battery_available_energy": {
+     "present": 78,
+     "pct": 100,
+     "type": "float",
+     "distinct": 35,
+     "samples": [
+      "0.89",
+      "0.98",
+      "0.95",
+      "0.24",
+      "0.31",
+      "0.07"
+     ],
+     "min": 0.04,
+     "max": 0.98,
+     "median": 0.815
+    },
+    "battery_available_energy_0": {
+     "present": 78,
+     "pct": 100,
+     "type": "float",
+     "distinct": 35,
+     "samples": [
+      "0.89",
+      "0.98",
+      "0.95",
+      "0.24",
+      "0.31",
+      "0.07"
+     ],
+     "min": 0.04,
+     "max": 0.98,
+     "median": 0.815
+    },
+    "battery_id_0": {
+     "present": 78,
+     "pct": 100,
+     "type": "int",
+     "distinct": 76,
+     "samples": [
+      "52569",
+      "92650",
+      "32337",
+      "49434",
+      "57850",
+      "100490"
+     ],
+     "min": 25370.0,
+     "max": 122518.0,
+     "median": 67974.0
+    },
+    "bike_name": {
+     "present": 78,
+     "pct": 100,
+     "type": "string",
+     "distinct": 76,
+     "samples": [
+      "5083242",
+      "5083383",
+      "5093602",
+      "5040963",
+      "5106905",
+      "5032715"
+     ],
+     "min": 5031767.0,
+     "max": 5116928.0,
+     "median": 5093923.0
+    },
+    "bike_remaining_mileage": {
+     "present": 78,
+     "pct": 100,
+     "type": "int",
+     "distinct": 58,
+     "samples": [
+      "48200",
+      "53700",
+      "51700",
+      "6800",
+      "14200",
+      "56600"
+     ],
+     "min": 0.0,
+     "max": 57500.0,
+     "median": 42650.0
+    },
+    "combined_battery_available_energy": {
+     "present": 78,
+     "pct": 100,
+     "type": "float",
+     "distinct": 35,
+     "samples": [
+      "0.89",
+      "0.98",
+      "0.95",
+      "0.24",
+      "0.31",
+      "0.07"
+     ],
+     "min": 0.04,
+     "max": 0.98,
+     "median": 0.815
+    },
+    "event": {
+     "present": 78,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "seat_close",
+      "seat_open",
+      "journey_start",
+      "journey_end"
+     ]
+    },
+    "from_bms": {
+     "present": 78,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "from_cache": {
+     "present": 78,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "intent": {
+     "present": 70,
+     "pct": 90,
+     "type": "int",
+     "distinct": 70,
+     "samples": [
+      "56350392",
+      "56350372",
+      "56350486",
+      "56350437",
+      "56350481",
+      "56350001"
+     ],
+     "min": 56346832.0,
+     "max": 153870625.0,
+     "median": 56350398.5
+    },
+    "latitude": {
+     "present": 78,
+     "pct": 100,
+     "type": "float",
+     "distinct": 76,
+     "samples": [
+      "12.949481",
+      "28.423204",
+      "12.985042",
+      "19.165484",
+      "12.906258",
+      "19.060326"
+     ],
+     "min": 12.853,
+     "max": 30.6487,
+     "median": 18.971
+    },
+    "longitude": {
+     "present": 78,
+     "pct": 100,
+     "type": "float",
+     "distinct": 76,
+     "samples": [
+      "77.697384",
+      "77.053952",
+      "77.679368",
+      "72.840456",
+      "77.637248",
+      "72.839016"
+     ],
+     "min": 72.8164,
+     "max": 88.3814,
+     "median": 77.4041
+    },
+    "mcu_odo_reading_current": {
+     "present": 78,
+     "pct": 100,
+     "type": "int",
+     "distinct": 76,
+     "samples": [
+      "17149200",
+      "5567900",
+      "70406400",
+      "25830000",
+      "9124200",
+      "28239100"
+     ],
+     "min": 156500.0,
+     "max": 138713900.0,
+     "median": 21349100.0
+    },
+    "skip_process": {
+     "present": 78,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "source": {
+     "present": 70,
+     "pct": 90,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "self_swap",
+      "ltr_start_journey",
+      "ltr_end_journey"
+     ]
+    },
+    "state": {
+     "present": 78,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "online",
+      "offline"
+     ]
+    },
+    "timestamp": {
+     "present": 78,
+     "pct": 100,
+     "type": "int",
+     "distinct": 27,
+     "samples": [
+      "1782320363",
+      "1782320362",
+      "1782320361",
+      "1782320360",
+      "1782320359",
+      "1782320358"
+     ],
+     "min": 1782320336.0,
+     "max": 1782320363.0,
+     "median": 1782320349.5
+    }
+   }
+  },
+  "DIY-BATTERY-SWAP-FAILURE": {
+   "rows": 17,
+   "params": {
+    "can_close_seat": {
+     "present": 17,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 0.0
+    },
+    "is_old_battery_removed": {
+     "present": 17,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "new_battery_qr_codes[]": {
+     "present": 5,
+     "pct": 29,
+     "type": "string",
+     "distinct": 5,
+     "samples": [
+      "ET016583",
+      "ET081839",
+      "ET038976",
+      "ET047651",
+      "ET075411"
+     ]
+    },
+    "new_battery_qr_codes[]#": {
+     "present": 17,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 0.0
+    },
+    "popup_code": {
+     "present": 17,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "OPEN_SEAT_AGAIN",
+      "SUCCESS_NEW_BATTERIES",
+      "INSERT_BATTERY_INTO_DIY_UNIT",
+      "DEFAULT"
+     ]
+    },
+    "swap_type": {
+     "present": 17,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "2"
+     ],
+     "min": 2.0,
+     "max": 2.0,
+     "median": 2.0
+    }
+   }
+  },
+  "DIY-BATTERY-SWAP-SUCCESS": {
+   "rows": 26,
+   "params": {
+    "can_close_seat": {
+     "present": 26,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "0",
+      "2",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 2.0,
+     "median": 0.0
+    },
+    "is_old_battery_removed": {
+     "present": 26,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "new_battery_qr_codes[]": {
+     "present": 1,
+     "pct": 4,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "ET081839"
+     ]
+    },
+    "new_battery_qr_codes[]#": {
+     "present": 26,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 0.0
+    },
+    "screen_code": {
+     "present": 26,
+     "pct": 100,
+     "type": "string",
+     "distinct": 5,
+     "samples": [
+      "OPEN_SEAT",
+      "EXCHANGE_BATTERY",
+      "SCAN_DIY_UNIT_QR",
+      "CLOSE_SEAT",
+      "ASK_FEEDBACK"
+     ]
+    },
+    "swap_type": {
+     "present": 26,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "2"
+     ],
+     "min": 2.0,
+     "max": 2.0,
+     "median": 2.0
+    }
+   }
+  },
+  "DIY-SELF-SWAP": {
+   "rows": 97,
+   "params": {
+    "beacon_enable": {
+     "present": 97,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "bike": {
+     "present": 97,
+     "pct": 100,
+     "type": "string",
+     "distinct": 69,
+     "samples": [
+      "5083242",
+      "5108095",
+      "5089969",
+      "5035235",
+      "5093602",
+      "5106905"
+     ],
+     "min": 5031767.0,
+     "max": 5116928.0,
+     "median": 5097909.0
+    },
+    "fault[]": {
+     "present": 20,
+     "pct": 21,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "11",
+      "4"
+     ],
+     "min": 4.0,
+     "max": 11.0,
+     "median": 11.0
+    },
+    "fault[]#": {
+     "present": 97,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "1",
+      "0",
+      "2"
+     ],
+     "min": 0.0,
+     "max": 2.0,
+     "median": 0.0
+    },
+    "mode": {
+     "present": 97,
+     "pct": 100,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "PARK",
+      "SWAP",
+      "FAULT"
+     ]
+    },
+    "old_bms": {
+     "present": 97,
+     "pct": 100,
+     "type": "string",
+     "distinct": 68,
+     "samples": [
+      "00050442EA51860B",
+      "0000000000000000",
+      "00050442E84180DC",
+      "00050442E5916260",
+      "00050442D9A12362",
+      "00050442F2E1A036"
+     ],
+     "min": 0.0,
+     "max": 5044317312773.0,
+     "median": 5044311864066.5
+    },
+    "old_soc": {
+     "present": 97,
+     "pct": 100,
+     "type": "string",
+     "distinct": 28,
+     "samples": [
+      "100",
+      "0",
+      "30",
+      "31",
+      "97",
+      "35"
+     ],
+     "min": 0.0,
+     "max": 100.0,
+     "median": 31.0
+    },
+    "request_id": {
+     "present": 97,
+     "pct": 100,
+     "type": "string",
+     "distinct": 69,
+     "samples": [
+      "185449665",
+      "185449823",
+      "185449945",
+      "185449940",
+      "185449599",
+      "185449931"
+     ],
+     "min": 185438324.0,
+     "max": 185449945.0,
+     "median": 185449834.0
+    },
+    "state": {
+     "present": 97,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "SWAP_COMPLETED",
+      "YCU_DB_DOOR_OPENED",
+      "SWAP_REQ_CREATED",
+      "SEAT_OPENED"
+     ]
+    },
+    "state_id": {
+     "present": 97,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "6",
+      "3",
+      "1",
+      "2"
+     ],
+     "min": 1.0,
+     "max": 6.0,
+     "median": 2.0
+    },
+    "timestamp": {
+     "present": 97,
+     "pct": 100,
+     "type": "int",
+     "distinct": 97,
+     "samples": [
+      "1782320364398",
+      "1782320365075",
+      "1782320364690",
+      "1782320363238",
+      "1782320362836",
+      "1782320363152"
+     ],
+     "min": 1782320336416.0,
+     "max": 1782320365075.0,
+     "median": 1782320351461.0
+    },
+    "token_id": {
+     "present": 97,
+     "pct": 100,
+     "type": "int",
+     "distinct": 69,
+     "samples": [
+      "56350392",
+      "56350452",
+      "56350498",
+      "56350496",
+      "56350372",
+      "56350437"
+     ],
+     "min": 56346832.0,
+     "max": 56350498.0,
+     "median": 56350405.0
+    }
+   }
+  },
+  "GM-BCS-STATE-BIKE_ATTACH": {
+   "rows": 2,
+   "params": {
+    "bike_name": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "5035232",
+      "5034735"
+     ],
+     "min": 5034735.0,
+     "max": 5035232.0,
+     "median": 5034983.5
+    },
+    "location_status_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "12",
+      "5"
+     ],
+     "min": 5.0,
+     "max": 12.0,
+     "median": 8.5
+    },
+    "state_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "40",
+      "35"
+     ],
+     "min": 35.0,
+     "max": 40.0,
+     "median": 37.5
+    }
+   }
+  },
+  "LBSA-TOKEN-CREATION-1": {
+   "rows": 46,
+   "params": {
+    "bike_name": {
+     "present": 46,
+     "pct": 100,
+     "type": "string",
+     "distinct": 46,
+     "samples": [
+      "5085510",
+      "5109342",
+      "5107366",
+      "5100776",
+      "5098113",
+      "5109741"
+     ],
+     "min": 5031767.0,
+     "max": 5116645.0,
+     "median": 5094496.0
+    },
+    "latitude": {
+     "present": 46,
+     "pct": 100,
+     "type": "float",
+     "distinct": 46,
+     "samples": [
+      "19.130085",
+      "19.1251417",
+      "12.9983029",
+      "28.5639248",
+      "12.9695095",
+      "12.9399929"
+     ],
+     "min": 9.9844,
+     "max": 28.7019,
+     "median": 18.9704
+    },
+    "longitude": {
+     "present": 46,
+     "pct": 100,
+     "type": "float",
+     "distinct": 46,
+     "samples": [
+      "72.816435",
+      "72.8649967",
+      "77.6153984",
+      "77.3335414",
+      "77.649243",
+      "77.6283789"
+     ],
+     "min": 72.8164,
+     "max": 78.3936,
+     "median": 77.2949
+    },
+    "ymax_id": {
+     "present": 46,
+     "pct": 100,
+     "type": "int",
+     "distinct": 37,
+     "samples": [
+      "403",
+      "748",
+      "761",
+      "777",
+      "647",
+      "327"
+     ],
+     "min": 228.0,
+     "max": 1079.0,
+     "median": 636.5
+    }
+   }
+  },
+  "LTR-FREE-SWAP-ALREADY-GRANTED": {
+   "rows": 1,
+   "params": {
+    "existing_brr_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "185411339"
+     ],
+     "min": 185411339.0,
+     "max": 185411339.0,
+     "median": 185411339.0
+    },
+    "free_bike_swaps": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "source": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "free bike swap added from yuzen"
+     ]
+    }
+   }
+  },
+  "LTR-PENALTY-WARNING-CLEARED": {
+   "rows": 1,
+   "params": {
+    "brr_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "185449912"
+     ],
+     "min": 185449912.0,
+     "max": 185449912.0,
+     "median": 185449912.0
+    },
+    "free_bike_swaps": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "source": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "free bike swap added from yuzen"
+     ]
+    }
+   }
+  },
+  "LTR-SLOT-AVAILABILITY-CHECK": {
+   "rows": 92,
+   "params": {
+    "hold_counts[]#": {
+     "present": 72,
+     "pct": 78,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 0.0
+    },
+    "hold_counts[].hold_count": {
+     "present": 2,
+     "pct": 2,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "2"
+     ],
+     "min": 2.0,
+     "max": 2.0,
+     "median": 2.0
+    },
+    "hold_counts[].slot_id": {
+     "present": 2,
+     "pct": 2,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "4658"
+     ],
+     "min": 4658.0,
+     "max": 4658.0,
+     "median": 4658.0
+    },
+    "slot_counts[]#": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "1",
+      "2",
+      "4",
+      "3"
+     ],
+     "min": 1.0,
+     "max": 4.0,
+     "median": 1.0
+    },
+    "slot_counts[].bike_billing_group": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "1",
+      "2",
+      "3"
+     ],
+     "min": 1.0,
+     "max": 3.0,
+     "median": 1.0
+    },
+    "slot_counts[].bike_category": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "5"
+     ],
+     "min": 5.0,
+     "max": 5.0,
+     "median": 5.0
+    },
+    "slot_counts[].raw_available_count": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "5"
+     ],
+     "min": 0.0,
+     "max": 5.0,
+     "median": 0.0
+    },
+    "slot_counts[].slot_id": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 16,
+     "samples": [
+      "4680",
+      "4652",
+      "4669",
+      "4704",
+      "4651",
+      "4687"
+     ],
+     "min": 4623.0,
+     "max": 4735.0,
+     "median": 4680.0
+    },
+    "slot_counts[].yz_id": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 14,
+     "samples": [
+      "6975",
+      "7506",
+      "8334",
+      "6592",
+      "7823",
+      "3069"
+     ],
+     "min": 3069.0,
+     "max": 8366.0,
+     "median": 6975.0
+    },
+    "source": {
+     "present": 92,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "getSlotBikeCountsV2"
+     ]
+    },
+    "zone_ids[]": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 18,
+     "samples": [
+      "6975",
+      "7506",
+      "8334",
+      "6882",
+      "8027",
+      "7823"
+     ],
+     "min": 6882.0,
+     "max": 8366.0,
+     "median": 7506.0
+    },
+    "zone_ids[]#": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 5,
+     "samples": [
+      "1",
+      "2",
+      "12",
+      "15",
+      "3"
+     ],
+     "min": 1.0,
+     "max": 15.0,
+     "median": 1.0
+    }
+   }
+  },
+  "LTR-SLOT-RESOLVED-COUNTS": {
+   "rows": 92,
+   "params": {
+    "resolved_counts[]#": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "2",
+      "1",
+      "3"
+     ],
+     "min": 1.0,
+     "max": 3.0,
+     "median": 1.0
+    },
+    "resolved_counts[].bike_count": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "0",
+      "1",
+      "3",
+      "2"
+     ],
+     "min": 0.0,
+     "max": 3.0,
+     "median": 0.0
+    },
+    "resolved_counts[].by_category.5.by_bbg[]#": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "1",
+      "3",
+      "2"
+     ],
+     "min": 1.0,
+     "max": 3.0,
+     "median": 1.0
+    },
+    "resolved_counts[].by_category.5.by_bbg[].bbg": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "1",
+      "2",
+      "3"
+     ],
+     "min": 1.0,
+     "max": 3.0,
+     "median": 1.0
+    },
+    "resolved_counts[].by_category.5.by_bbg[].count": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "0",
+      "3",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 3.0,
+     "median": 0.0
+    },
+    "resolved_counts[].by_category.5.by_bbg[].slot_id": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 23,
+     "samples": [
+      "4680",
+      "4652",
+      "4669",
+      "4670",
+      "4619",
+      "4707"
+     ],
+     "min": 4617.0,
+     "max": 4722.0,
+     "median": 4680.0
+    },
+    "resolved_counts[].by_category.5.total": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "0",
+      "1",
+      "3",
+      "2"
+     ],
+     "min": 0.0,
+     "max": 3.0,
+     "median": 0.0
+    },
+    "resolved_counts[].by_category.6.by_bbg[]#": {
+     "present": 4,
+     "pct": 4,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "resolved_counts[].by_category.6.total": {
+     "present": 4,
+     "pct": 4,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "resolved_counts[].zone_id": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 18,
+     "samples": [
+      "6975",
+      "7506",
+      "8334",
+      "8027",
+      "6882",
+      "7823"
+     ],
+     "min": 6882.0,
+     "max": 8366.0,
+     "median": 7506.0
+    },
+    "source": {
+     "present": 92,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "resolveSlotCountsV2"
+     ]
+    },
+    "zone_ids[]": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 18,
+     "samples": [
+      "6975",
+      "7506",
+      "8334",
+      "8027",
+      "6882",
+      "7823"
+     ],
+     "min": 6882.0,
+     "max": 8366.0,
+     "median": 7506.0
+    },
+    "zone_ids[]#": {
+     "present": 92,
+     "pct": 100,
+     "type": "int",
+     "distinct": 5,
+     "samples": [
+      "2",
+      "1",
+      "15",
+      "12",
+      "3"
+     ],
+     "min": 1.0,
+     "max": 15.0,
+     "median": 1.0
+    }
+   }
+  },
+  "LTR-SURGE-CHARGE-CREATED": {
+   "rows": 2,
+   "params": {
+    "amount": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "70"
+     ],
+     "min": 70.0,
+     "max": 70.0,
+     "median": 70.0
+    },
+    "cost": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "10"
+     ],
+     "min": 10.0,
+     "max": 10.0,
+     "median": 10.0
+    },
+    "days_max": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7"
+     ],
+     "min": 7.0,
+     "max": 7.0,
+     "median": 7.0
+    },
+    "group_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "185449884",
+      "185449856"
+     ],
+     "min": 185449856.0,
+     "max": 185449884.0,
+     "median": 185449870.0
+    },
+    "plan_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "21734"
+     ],
+     "min": 21734.0,
+     "max": 21734.0,
+     "median": 21734.0
+    },
+    "reservation_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7595822",
+      "6074366"
+     ],
+     "min": 6074366.0,
+     "max": 7595822.0,
+     "median": 6835094.0
+    },
+    "source": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "createExtensionRequest"
+     ]
+    },
+    "surge_request_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "185449885",
+      "185449857"
+     ],
+     "min": 185449857.0,
+     "max": 185449885.0,
+     "median": 185449871.0
+    }
+   }
+  },
+  "LTR-SURGE-PLAN-CHECK": {
+   "rows": 2,
+   "params": {
+    "bg_change_available": {
+     "present": 2,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "cost": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "10"
+     ],
+     "min": 10.0,
+     "max": 10.0,
+     "median": 10.0
+    },
+    "plan_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "21734"
+     ],
+     "min": 21734.0,
+     "max": 21734.0,
+     "median": 21734.0
+    },
+    "request_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "185449884",
+      "185449856"
+     ],
+     "min": 185449856.0,
+     "max": 185449884.0,
+     "median": 185449870.0
+    },
+    "reservation_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7595822",
+      "6074366"
+     ],
+     "min": 6074366.0,
+     "max": 7595822.0,
+     "median": 6835094.0
+    },
+    "source": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "createExtensionRequest"
+     ]
+    },
+    "will_charge": {
+     "present": 2,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    }
+   }
+  },
+  "QR-BCS-STATE": {
+   "rows": 1,
+   "params": {
+    "bike_name": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "5047269"
+     ],
+     "min": 5047269.0,
+     "max": 5047269.0,
+     "median": 5047269.0
+    },
+    "location_status_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "12"
+     ],
+     "min": 12.0,
+     "max": 12.0,
+     "median": 12.0
+    },
+    "state_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "40"
+     ],
+     "min": 40.0,
+     "max": 40.0,
+     "median": 40.0
+    }
+   }
+  },
+  "RJS-BRPA-DEDUCTED": {
+   "rows": 2,
+   "params": {
+    "brpa_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "6920723",
+      "7015670"
+     ],
+     "min": 6920723.0,
+     "max": 7015670.0,
+     "median": 6968196.5
+    },
+    "journey_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "153839300",
+      "153835555"
+     ],
+     "min": 153835555.0,
+     "max": 153839300.0,
+     "median": 153837427.5
+    },
+    "promo_amount": {
+     "present": 2,
+     "pct": 100,
+     "type": "float/int",
+     "distinct": 2,
+     "samples": [
+      "47.5",
+      "91"
+     ],
+     "min": 47.5,
+     "max": 91.0,
+     "median": 69.25
+    },
+    "rider_user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7988521",
+      "7484589"
+     ],
+     "min": 7484589.0,
+     "max": 7988521.0,
+     "median": 7736555.0
+    },
+    "user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "2"
+     ],
+     "min": 2.0,
+     "max": 2.0,
+     "median": 2.0
+    }
+   }
+  },
+  "RJS-END-JOURNEY": {
+   "rows": 2,
+   "params": {
+    "action": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "lock"
+     ]
+    },
+    "battery_available_energy": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "0.33",
+      "0.7"
+     ],
+     "min": 0.33,
+     "max": 0.7,
+     "median": 0.515
+    },
+    "bike_name": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "5088142",
+      "5084576"
+     ],
+     "min": 5084576.0,
+     "max": 5088142.0,
+     "median": 5086359.0
+    },
+    "kms_to_deduct": {
+     "present": 2,
+     "pct": 100,
+     "type": "float/int",
+     "distinct": 2,
+     "samples": [
+      "47.5",
+      "91"
+     ],
+     "min": 47.5,
+     "max": 91.0,
+     "median": 69.25
+    },
+    "latitude": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "12.957591",
+      "12.979842"
+     ],
+     "min": 12.9576,
+     "max": 12.9798,
+     "median": 12.9687
+    },
+    "longitude": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "77.70288",
+      "77.679016"
+     ],
+     "min": 77.679,
+     "max": 77.7029,
+     "median": 77.6909
+    },
+    "mcu_odo_reading_current": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "19626300",
+      "52682200"
+     ],
+     "min": 19626300.0,
+     "max": 52682200.0,
+     "median": 36154250.0
+    },
+    "rider_user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7988521",
+      "7484589"
+     ],
+     "min": 7484589.0,
+     "max": 7988521.0,
+     "median": 7736555.0
+    },
+    "units_to_deduct": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "0.93",
+      "1.79"
+     ],
+     "min": 0.93,
+     "max": 1.79,
+     "median": 1.36
+    },
+    "user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "2"
+     ],
+     "min": 2.0,
+     "max": 2.0,
+     "median": 2.0
+    }
+   }
+  },
+  "RJS-ODO-COMPARE-END": {
+   "rows": 2,
+   "params": {
+    "action": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "lock"
+     ]
+    },
+    "bike_name": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "5088142",
+      "5084576"
+     ],
+     "min": 5084576.0,
+     "max": 5088142.0,
+     "median": 5086359.0
+    },
+    "bike_odo_reading_before_mcu_swap": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "58084500",
+      "52260100"
+     ],
+     "min": 52260100.0,
+     "max": 58084500.0,
+     "median": 55172300.0
+    },
+    "mcu_odo_reading_at_swap": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "19318700",
+      "52232300"
+     ],
+     "min": 19318700.0,
+     "max": 52232300.0,
+     "median": 35775500.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "19626300",
+      "52682200"
+     ],
+     "min": 19626300.0,
+     "max": 52682200.0,
+     "median": 36154250.0
+    },
+    "odo_current_flow": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "19626300",
+      "52682200"
+     ],
+     "min": 19626300.0,
+     "max": 52682200.0,
+     "median": 36154250.0
+    },
+    "odo_new_table": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "58392100",
+      "52710000"
+     ],
+     "min": 52710000.0,
+     "max": 58392100.0,
+     "median": 55551050.0
+    },
+    "reservation_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7368660",
+      "7512095"
+     ],
+     "min": 7368660.0,
+     "max": 7512095.0,
+     "median": 7440377.5
+    },
+    "rider_user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7988521",
+      "7484589"
+     ],
+     "min": 7484589.0,
+     "max": 7988521.0,
+     "median": 7736555.0
+    },
+    "user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "2"
+     ],
+     "min": 2.0,
+     "max": 2.0,
+     "median": 2.0
+    }
+   }
+  },
+  "RJS-ODO-COMPARE-PAUSE": {
+   "rows": 182,
+   "params": {
+    "action": {
+     "present": 182,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "lock"
+     ]
+    },
+    "bike_name": {
+     "present": 182,
+     "pct": 100,
+     "type": "string",
+     "distinct": 167,
+     "samples": [
+      "5044297",
+      "5085207",
+      "5085516",
+      "5080726",
+      "5104540",
+      "5090910"
+     ],
+     "min": 5031115.0,
+     "max": 5116932.0,
+     "median": 5090910.0
+    },
+    "bike_odo_reading_before_mcu_swap": {
+     "present": 178,
+     "pct": 98,
+     "type": "int",
+     "distinct": 164,
+     "samples": [
+      "52333200",
+      "48577700",
+      "23527000",
+      "50865400",
+      "46555400",
+      "54566600"
+     ],
+     "min": 3246500.0,
+     "max": 74329000.0,
+     "median": 47616700.0
+    },
+    "mcu_odo_reading_at_swap": {
+     "present": 178,
+     "pct": 98,
+     "type": "int",
+     "distinct": 157,
+     "samples": [
+      "16427400",
+      "28666200",
+      "183900",
+      "2891000",
+      "4498100",
+      "20105000"
+     ],
+     "min": 0.0,
+     "max": 69472000.0,
+     "median": 16243200.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 178,
+     "pct": 98,
+     "type": "int",
+     "distinct": 160,
+     "samples": [
+      "28393000",
+      "28983800",
+      "249300",
+      "5263300",
+      "4550500",
+      "23380600"
+     ],
+     "min": 0.0,
+     "max": 69709500.0,
+     "median": 17723350.0
+    },
+    "odo_current_flow": {
+     "present": 182,
+     "pct": 100,
+     "type": "int",
+     "distinct": 168,
+     "samples": [
+      "30078100",
+      "28983800",
+      "249300",
+      "5263300",
+      "4550500",
+      "23380600"
+     ],
+     "min": 249300.0,
+     "max": 69709500.0,
+     "median": 20240450.0
+    },
+    "odo_new_table": {
+     "present": 182,
+     "pct": 100,
+     "type": "int/null",
+     "distinct": 165,
+     "samples": [
+      "64298800",
+      "48895300",
+      "23592400",
+      "53237700",
+      "46607800",
+      "57842200"
+     ],
+     "min": 6859000.0,
+     "max": 74651900.0,
+     "median": 48858100.0
+    },
+    "reservation_id": {
+     "present": 182,
+     "pct": 100,
+     "type": "int",
+     "distinct": 167,
+     "samples": [
+      "7872923",
+      "7906256",
+      "7140333",
+      "5880009",
+      "7921143",
+      "7502855"
+     ],
+     "min": 2713973.0,
+     "max": 7929580.0,
+     "median": 7804309.0
+    },
+    "rider_user_id": {
+     "present": 182,
+     "pct": 100,
+     "type": "int",
+     "distinct": 167,
+     "samples": [
+      "10156216",
+      "6583564",
+      "7609716",
+      "9263310",
+      "7694598",
+      "9893382"
+     ],
+     "min": 2124796.0,
+     "max": 10392906.0,
+     "median": 9676759.0
+    },
+    "user_id": {
+     "present": 182,
+     "pct": 100,
+     "type": "int",
+     "distinct": 167,
+     "samples": [
+      "10156216",
+      "6583564",
+      "7609716",
+      "9263310",
+      "7694598",
+      "9893382"
+     ],
+     "min": 2124796.0,
+     "max": 10392906.0,
+     "median": 9676759.0
+    }
+   }
+  },
+  "RJS-ODO-COMPARE-RESUME": {
+   "rows": 158,
+   "params": {
+    "action": {
+     "present": 158,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "unlock"
+     ]
+    },
+    "bike_name": {
+     "present": 158,
+     "pct": 100,
+     "type": "string",
+     "distinct": 144,
+     "samples": [
+      "5091259",
+      "5038521",
+      "5038305",
+      "5090020",
+      "5100867",
+      "5032299"
+     ],
+     "min": 5030476.0,
+     "max": 5116185.0,
+     "median": 5091553.5
+    },
+    "bike_odo_reading_before_mcu_swap": {
+     "present": 149,
+     "pct": 94,
+     "type": "int",
+     "distinct": 136,
+     "samples": [
+      "56701500",
+      "58755100",
+      "64930800",
+      "52386600",
+      "46753300",
+      "40425800"
+     ],
+     "min": 0.0,
+     "max": 131789600.0,
+     "median": 46578200.0
+    },
+    "mcu_odo_reading_at_swap": {
+     "present": 149,
+     "pct": 94,
+     "type": "int",
+     "distinct": 133,
+     "samples": [
+      "22709800",
+      "29150500",
+      "1594200",
+      "15947600",
+      "46629400",
+      "27051500"
+     ],
+     "min": 0.0,
+     "max": 69607600.0,
+     "median": 20105000.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 149,
+     "pct": 94,
+     "type": "int",
+     "distinct": 134,
+     "samples": [
+      "22809800",
+      "29206600",
+      "3201500",
+      "16418200",
+      "46824000",
+      "28357600"
+     ],
+     "min": 0.0,
+     "max": 69642400.0,
+     "median": 21847200.0
+    },
+    "odo_current_flow": {
+     "present": 158,
+     "pct": 100,
+     "type": "int",
+     "distinct": 145,
+     "samples": [
+      "22809800",
+      "29206600",
+      "3201500",
+      "16418200",
+      "46824000",
+      "28357600"
+     ],
+     "min": 96600.0,
+     "max": 69642400.0,
+     "median": 21847200.0
+    },
+    "odo_new_table": {
+     "present": 158,
+     "pct": 100,
+     "type": "int/null",
+     "distinct": 137,
+     "samples": [
+      "56801500",
+      "58811200",
+      "66538100",
+      "52857200",
+      "46947900",
+      "41731900"
+     ],
+     "min": 5373500.0,
+     "max": 132147300.0,
+     "median": 46632500.0
+    },
+    "reservation_id": {
+     "present": 158,
+     "pct": 100,
+     "type": "int",
+     "distinct": 144,
+     "samples": [
+      "7899319",
+      "7909975",
+      "7501040",
+      "5937695",
+      "7923955",
+      "7851252"
+     ],
+     "min": 5627094.0,
+     "max": 7926873.0,
+     "median": 7786934.0
+    },
+    "rider_user_id": {
+     "present": 158,
+     "pct": 100,
+     "type": "int",
+     "distinct": 144,
+     "samples": [
+      "10244058",
+      "10382606",
+      "9624856",
+      "5980956",
+      "10390037",
+      "9919415"
+     ],
+     "min": 522517.0,
+     "max": 10391320.0,
+     "median": 9794102.0
+    },
+    "user_id": {
+     "present": 158,
+     "pct": 100,
+     "type": "int",
+     "distinct": 144,
+     "samples": [
+      "10244058",
+      "10382606",
+      "9624856",
+      "5980956",
+      "10390037",
+      "9919415"
+     ],
+     "min": 522517.0,
+     "max": 10391320.0,
+     "median": 9794102.0
+    }
+   }
+  },
+  "RJS-ODO-COMPARE-START": {
+   "rows": 4,
+   "params": {
+    "action": {
+     "present": 4,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "lock",
+      "unlock"
+     ]
+    },
+    "bike_name": {
+     "present": 4,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "5088142",
+      "5035232",
+      "5084576",
+      "5034735"
+     ],
+     "min": 5034735.0,
+     "max": 5088142.0,
+     "median": 5059904.0
+    },
+    "bike_odo_reading_before_mcu_swap": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "58084500",
+      "10028600",
+      "52260100",
+      "47049100"
+     ],
+     "min": 10028600.0,
+     "max": 58084500.0,
+     "median": 49654600.0
+    },
+    "mcu_odo_reading_at_swap": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "19318700",
+      "4639700",
+      "52232300",
+      "21946900"
+     ],
+     "min": 4639700.0,
+     "max": 52232300.0,
+     "median": 20632800.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "19626300",
+      "4645900",
+      "52682200",
+      "22070200"
+     ],
+     "min": 4645900.0,
+     "max": 52682200.0,
+     "median": 20848250.0
+    },
+    "odo_current_flow": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "19626300",
+      "4645900",
+      "52682200",
+      "22070200"
+     ],
+     "min": 4645900.0,
+     "max": 52682200.0,
+     "median": 20848250.0
+    },
+    "odo_new_table": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "58392100",
+      "10034800",
+      "52710000",
+      "47172400"
+     ],
+     "min": 10034800.0,
+     "max": 58392100.0,
+     "median": 49941200.0
+    },
+    "reservation_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "7368660",
+      "7929942",
+      "7512095",
+      "7864272"
+     ],
+     "min": 7368660.0,
+     "max": 7929942.0,
+     "median": 7688183.5
+    },
+    "rider_user_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "7988521",
+      "10387722",
+      "7484589",
+      "10352987"
+     ],
+     "min": 7484589.0,
+     "max": 10387722.0,
+     "median": 9170754.0
+    },
+    "user_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "2",
+      "10387722",
+      "10352987"
+     ],
+     "min": 2.0,
+     "max": 10387722.0,
+     "median": 5176494.5
+    }
+   }
+  },
+  "RJS-PAUSE-RIDE": {
+   "rows": 183,
+   "params": {
+    "action": {
+     "present": 183,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "lock"
+     ]
+    },
+    "battery_available_energy": {
+     "present": 183,
+     "pct": 100,
+     "type": "float/int",
+     "distinct": 68,
+     "samples": [
+      "0.44",
+      "0.56",
+      "0.59",
+      "0.31",
+      "0.7",
+      "0.41"
+     ],
+     "min": 0.0,
+     "max": 0.98,
+     "median": 0.57
+    },
+    "bike_name": {
+     "present": 183,
+     "pct": 100,
+     "type": "string",
+     "distinct": 168,
+     "samples": [
+      "5080726",
+      "5085516",
+      "5085207",
+      "5086484",
+      "5104540",
+      "5044297"
+     ],
+     "min": 5031115.0,
+     "max": 5116932.0,
+     "median": 5090910.0
+    },
+    "jd_units_to_deduct": {
+     "present": 183,
+     "pct": 100,
+     "type": "string",
+     "distinct": 44,
+     "samples": [
+      "0.00",
+      "50.00",
+      "30.00",
+      "20.00",
+      "360.00",
+      "130.00"
+     ],
+     "min": -130.0,
+     "max": 1690.0,
+     "median": 40.0
+    },
+    "live_journey_id": {
+     "present": 183,
+     "pct": 100,
+     "type": "int",
+     "distinct": 168,
+     "samples": [
+      "153863027",
+      "153859101",
+      "153820115",
+      "153819628",
+      "153854948",
+      "153818356"
+     ],
+     "min": 153818331.0,
+     "max": 153870621.0,
+     "median": 153843902.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 183,
+     "pct": 100,
+     "type": "int",
+     "distinct": 169,
+     "samples": [
+      "5263300",
+      "249300",
+      "28983800",
+      "12002200",
+      "4550500",
+      "30078100"
+     ],
+     "min": 249300.0,
+     "max": 69709500.0,
+     "median": 20364600.0
+    },
+    "reservation_id": {
+     "present": 183,
+     "pct": 100,
+     "type": "int",
+     "distinct": 168,
+     "samples": [
+      "5880009",
+      "7140333",
+      "7906256",
+      "7717353",
+      "7921143",
+      "7872923"
+     ],
+     "min": 2713973.0,
+     "max": 7929580.0,
+     "median": 7804658.0
+    },
+    "rider_user_id": {
+     "present": 183,
+     "pct": 100,
+     "type": "int",
+     "distinct": 168,
+     "samples": [
+      "9263310",
+      "7609716",
+      "6583564",
+      "10263482",
+      "7694598",
+      "10156216"
+     ],
+     "min": 2124796.0,
+     "max": 10392906.0,
+     "median": 9667226.0
+    },
+    "user_id": {
+     "present": 183,
+     "pct": 100,
+     "type": "int",
+     "distinct": 168,
+     "samples": [
+      "9263310",
+      "7609716",
+      "6583564",
+      "10263482",
+      "7694598",
+      "10156216"
+     ],
+     "min": 2124796.0,
+     "max": 10392906.0,
+     "median": 9667226.0
+    }
+   }
+  },
+  "RJS-RESUME-RIDE": {
+   "rows": 157,
+   "params": {
+    "action": {
+     "present": 157,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "unlock"
+     ]
+    },
+    "battery_available_energy": {
+     "present": 157,
+     "pct": 100,
+     "type": "float/int",
+     "distinct": 67,
+     "samples": [
+      "0.18",
+      "0.33",
+      "0.42",
+      "0.67",
+      "0.56",
+      "0.74"
+     ],
+     "min": 0.0,
+     "max": 0.98,
+     "median": 0.59
+    },
+    "bike_name": {
+     "present": 157,
+     "pct": 100,
+     "type": "string",
+     "distinct": 143,
+     "samples": [
+      "5100867",
+      "5038305",
+      "5115466",
+      "5090020",
+      "5032299",
+      "5038521"
+     ],
+     "min": 5030476.0,
+     "max": 5116185.0,
+     "median": 5091555.0
+    },
+    "jd_units_to_deduct": {
+     "present": 157,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "0.00",
+      "930.00",
+      "-210.00",
+      "-280.00"
+     ],
+     "min": -280.0,
+     "max": 930.0,
+     "median": 0.0
+    },
+    "live_journey_id": {
+     "present": 157,
+     "pct": 100,
+     "type": "int",
+     "distinct": 143,
+     "samples": [
+      "153862758",
+      "153845836",
+      "153844816",
+      "153835945",
+      "153865650",
+      "153853435"
+     ],
+     "min": 153818332.0,
+     "max": 153870157.0,
+     "median": 153839162.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 157,
+     "pct": 100,
+     "type": "int",
+     "distinct": 144,
+     "samples": [
+      "46824000",
+      "3201500",
+      "2769100",
+      "16418200",
+      "28357600",
+      "29206600"
+     ],
+     "min": 96600.0,
+     "max": 69642400.0,
+     "median": 21847200.0
+    },
+    "reservation_id": {
+     "present": 157,
+     "pct": 100,
+     "type": "int",
+     "distinct": 143,
+     "samples": [
+      "7923955",
+      "7501040",
+      "7653646",
+      "5937695",
+      "7851252",
+      "7909975"
+     ],
+     "min": 5627094.0,
+     "max": 7926873.0,
+     "median": 7786934.0
+    },
+    "rider_user_id": {
+     "present": 157,
+     "pct": 100,
+     "type": "int",
+     "distinct": 143,
+     "samples": [
+      "10390037",
+      "9624856",
+      "10209868",
+      "5980956",
+      "9919415",
+      "10382606"
+     ],
+     "min": 522517.0,
+     "max": 10391320.0,
+     "median": 9805474.0
+    },
+    "user_id": {
+     "present": 157,
+     "pct": 100,
+     "type": "int",
+     "distinct": 143,
+     "samples": [
+      "10390037",
+      "9624856",
+      "10209868",
+      "5980956",
+      "9919415",
+      "10382606"
+     ],
+     "min": 522517.0,
+     "max": 10391320.0,
+     "median": 9805474.0
+    }
+   }
+  },
+  "RJS-START-JOURNEY": {
+   "rows": 4,
+   "params": {
+    "action": {
+     "present": 4,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "lock",
+      "unlock"
+     ]
+    },
+    "battery_available_energy": {
+     "present": 4,
+     "pct": 100,
+     "type": "float",
+     "distinct": 4,
+     "samples": [
+      "0.33",
+      "0.97",
+      "0.7",
+      "0.76"
+     ],
+     "min": 0.33,
+     "max": 0.97,
+     "median": 0.73
+    },
+    "bike_name": {
+     "present": 4,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "5088142",
+      "5035232",
+      "5084576",
+      "5034735"
+     ],
+     "min": 5034735.0,
+     "max": 5088142.0,
+     "median": 5059904.0
+    },
+    "mcu_odo_reading_current": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "19626300",
+      "4645900",
+      "52682200",
+      "22070200"
+     ],
+     "min": 4645900.0,
+     "max": 52682200.0,
+     "median": 20848250.0
+    },
+    "reservation_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "7368660",
+      "7929942",
+      "7512095",
+      "7864272"
+     ],
+     "min": 7368660.0,
+     "max": 7929942.0,
+     "median": 7688183.5
+    },
+    "rider_user_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "7988521",
+      "10387722",
+      "7484589",
+      "10352987"
+     ],
+     "min": 7484589.0,
+     "max": 10387722.0,
+     "median": 9170754.0
+    },
+    "switch_time": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "1782325800",
+      "1782323948"
+     ],
+     "min": 1782323948.0,
+     "max": 1782325800.0,
+     "median": 1782325800.0
+    },
+    "user_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "2",
+      "10387722",
+      "10352987"
+     ],
+     "min": 2.0,
+     "max": 10387722.0,
+     "median": 5176494.5
+    }
+   }
+  },
+  "RSA-ACTIVE-STATE-CHECK": {
+   "rows": 1,
+   "params": {
+    "rsa_active": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "timings.end_hr": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "24"
+     ],
+     "min": 24.0,
+     "max": 24.0,
+     "median": 24.0
+    },
+    "timings.start_hr": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7"
+     ],
+     "min": 7.0,
+     "max": 7.0,
+     "median": 7.0
+    }
+   }
+  },
+  "RSA-DETECT-BIKE-FAULT-HIT": {
+   "rows": 1,
+   "params": {
+    "payload.bike_name": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "5107207"
+     ],
+     "min": 5107207.0,
+     "max": 5107207.0,
+     "median": 5107207.0
+    },
+    "payload.latitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "12.8835794"
+     ],
+     "min": 12.8836,
+     "max": 12.8836,
+     "median": 12.8836
+    },
+    "payload.longitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "77.6734169"
+     ],
+     "min": 77.6734,
+     "max": 77.6734,
+     "median": 77.6734
+    },
+    "payload.order_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7867402"
+     ],
+     "min": 7867402.0,
+     "max": 7867402.0,
+     "median": 7867402.0
+    },
+    "payload.source_type_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "3"
+     ],
+     "min": 3.0,
+     "max": 3.0,
+     "median": 3.0
+    }
+   }
+  },
+  "RSA-NO-FAULT-FOUND": {
+   "rows": 1,
+   "params": {
+    "final_action": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "rsa_manual"
+     ]
+    },
+    "reason": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "No fault detected, manual RSA suggested"
+     ]
+    },
+    "response.cta_button_action": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "rsa_manual"
+     ]
+    },
+    "response.cta_button_color": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "#277DF1"
+     ]
+    },
+    "response.cta_button_text": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "Call"
+     ]
+    },
+    "response.is_fault_found": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "response.lottie_type_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "response.subtitle": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "We will try our best to assist you"
+     ]
+    },
+    "response.subtitle_color": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "#414141"
+     ]
+    },
+    "response.title": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "Call for road side assitance"
+     ]
+    },
+    "response.title_color": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "#1D1D1D"
+     ]
+    },
+    "source_type_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "3"
+     ],
+     "min": 3.0,
+     "max": 3.0,
+     "median": 3.0
+    }
+   }
+  },
+  "SB-YMAX-CANCEL": {
+   "rows": 2,
+   "params": {
+    "bike_name": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "5083474",
+      "5100377"
+     ],
+     "min": 5083474.0,
+     "max": 5100377.0,
+     "median": 5091925.5
+    },
+    "latitude": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "28.6174121",
+      "12.9695811"
+     ],
+     "min": 12.9696,
+     "max": 28.6174,
+     "median": 20.7935
+    },
+    "longitude": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "77.4216071",
+      "77.665382"
+     ],
+     "min": 77.4216,
+     "max": 77.6654,
+     "median": 77.5435
+    },
+    "token_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "56350375",
+      "56350374"
+     ],
+     "min": 56350374.0,
+     "max": 56350375.0,
+     "median": 56350374.5
+    },
+    "ymax_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "957",
+      "647"
+     ],
+     "min": 647.0,
+     "max": 957.0,
+     "median": 802.0
+    }
+   }
+  },
+  "SB-YMAX-CHECKIN": {
+   "rows": 2,
+   "params": {
+    "bike_name": {
+     "present": 2,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "5084551",
+      "5088450"
+     ],
+     "min": 5084551.0,
+     "max": 5088450.0,
+     "median": 5086500.5
+    },
+    "latitude": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "12.9811187",
+      "12.9759079"
+     ],
+     "min": 12.9759,
+     "max": 12.9811,
+     "median": 12.9785
+    },
+    "longitude": {
+     "present": 2,
+     "pct": 100,
+     "type": "float",
+     "distinct": 2,
+     "samples": [
+      "77.5966674",
+      "77.6518042"
+     ],
+     "min": 77.5967,
+     "max": 77.6518,
+     "median": 77.6242
+    },
+    "token_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "56350502",
+      "56350231"
+     ],
+     "min": 56350231.0,
+     "max": 56350502.0,
+     "median": 56350366.5
+    },
+    "ymax_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "274",
+      "647"
+     ],
+     "min": 274.0,
+     "max": 647.0,
+     "median": 460.5
+    }
+   }
+  },
+  "SB-YMAX-CREATE": {
+   "rows": 4,
+   "params": {
+    "bike_name": {
+     "present": 4,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "5098113",
+      "5084551",
+      "5083474",
+      "5099815"
+     ],
+     "min": 5083474.0,
+     "max": 5099815.0,
+     "median": 5091332.0
+    },
+    "latitude": {
+     "present": 4,
+     "pct": 100,
+     "type": "float",
+     "distinct": 4,
+     "samples": [
+      "12.9695095",
+      "12.9811187",
+      "28.6167506",
+      "12.9781424"
+     ],
+     "min": 12.9695,
+     "max": 28.6168,
+     "median": 12.9796
+    },
+    "longitude": {
+     "present": 4,
+     "pct": 100,
+     "type": "float",
+     "distinct": 4,
+     "samples": [
+      "77.649243",
+      "77.5966674",
+      "77.418379",
+      "77.6020692"
+     ],
+     "min": 77.4184,
+     "max": 77.6492,
+     "median": 77.5994
+    },
+    "token_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "56350506",
+      "56350502",
+      "56350499",
+      "56350484"
+     ],
+     "min": 56350484.0,
+     "max": 56350506.0,
+     "median": 56350500.5
+    },
+    "ymax_id": {
+     "present": 4,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "647",
+      "274",
+      "957"
+     ],
+     "min": 274.0,
+     "max": 957.0,
+     "median": 460.5
+    }
+   }
+  },
+  "SB-YMAX-SEAT-OPEN": {
+   "rows": 1,
+   "params": {
+    "bike_name": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "5102240"
+     ],
+     "min": 5102240.0,
+     "max": 5102240.0,
+     "median": 5102240.0
+    },
+    "latitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "12.9241492"
+     ],
+     "min": 12.9241,
+     "max": 12.9241,
+     "median": 12.9241
+    },
+    "longitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "77.6188345"
+     ],
+     "min": 77.6188,
+     "max": 77.6188,
+     "median": 77.6188
+    },
+    "token_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "56350001"
+     ],
+     "min": 56350001.0,
+     "max": 56350001.0,
+     "median": 56350001.0
+    },
+    "ymax_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "173"
+     ],
+     "min": 173.0,
+     "max": 173.0,
+     "median": 173.0
+    }
+   }
+  },
+  "SB-YMAX-SWAP-CLOSE": {
+   "rows": 3,
+   "params": {
+    "bike_name": {
+     "present": 3,
+     "pct": 100,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "5096109",
+      "5111468",
+      "5115796"
+     ],
+     "min": 5096109.0,
+     "max": 5115796.0,
+     "median": 5111468.0
+    },
+    "latitude": {
+     "present": 3,
+     "pct": 100,
+     "type": "float",
+     "distinct": 3,
+     "samples": [
+      "12.9797186",
+      "17.4691463",
+      "17.4782653"
+     ],
+     "min": 12.9797,
+     "max": 17.4783,
+     "median": 17.4691
+    },
+    "longitude": {
+     "present": 3,
+     "pct": 100,
+     "type": "float",
+     "distinct": 3,
+     "samples": [
+      "77.7540088",
+      "78.4316028",
+      "78.3061547"
+     ],
+     "min": 77.754,
+     "max": 78.4316,
+     "median": 78.3062
+    },
+    "token_id": {
+     "present": 3,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "56350426",
+      "56350400",
+      "56350373"
+     ],
+     "min": 56350373.0,
+     "max": 56350426.0,
+     "median": 56350400.0
+    },
+    "ymax_id": {
+     "present": 3,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "897",
+      "1058",
+      "558"
+     ],
+     "min": 558.0,
+     "max": 1058.0,
+     "median": 897.0
+    }
+   }
+  },
+  "SERVER-ENDRIDE-LOCK-COMMAND-FAILED": {
+   "rows": 6,
+   "params": {
+    "bike_name": {
+     "present": 6,
+     "pct": 100,
+     "type": "string",
+     "distinct": 5,
+     "samples": [
+      "5085677",
+      "5034546",
+      "5090104",
+      "5090042",
+      "5088056"
+     ],
+     "min": 5034546.0,
+     "max": 5090104.0,
+     "median": 5086866.5
+    }
+   }
+  },
+  "SERVER-ENDRIDE-LOCK-COMMAND-SENT": {
+   "rows": 17,
+   "params": {
+    "bike_name": {
+     "present": 17,
+     "pct": 100,
+     "type": "string",
+     "distinct": 12,
+     "samples": [
+      "5085677",
+      "5034187",
+      "5048771",
+      "5099030",
+      "5034546",
+      "5049473"
+     ],
+     "min": 5034187.0,
+     "max": 5101211.0,
+     "median": 5088056.0
+    }
+   }
+  },
+  "SERVER-ENDRIDE-LOCK-COMMAND-SUCCESS": {
+   "rows": 11,
+   "params": {
+    "bike_name": {
+     "present": 11,
+     "pct": 100,
+     "type": "string",
+     "distinct": 11,
+     "samples": [
+      "5085677",
+      "5034187",
+      "5048771",
+      "5099030",
+      "5049473",
+      "5090104"
+     ],
+     "min": 5034187.0,
+     "max": 5101211.0,
+     "median": 5088056.0
+    }
+   }
+  },
+  "SERVER-UNLOCK-COMMAND-FAILED": {
+   "rows": 10,
+   "params": {
+    "bike_name": {
+     "present": 10,
+     "pct": 100,
+     "type": "string",
+     "distinct": 9,
+     "samples": [
+      "5085516",
+      "5107818",
+      "5114015",
+      "5114978",
+      "5082161",
+      "5110785"
+     ],
+     "min": 5038305.0,
+     "max": 5114978.0,
+     "median": 5109301.5
+    }
+   }
+  },
+  "SERVER-UNLOCK-COMMAND-SENT": {
+   "rows": 10,
+   "params": {
+    "bike_name": {
+     "present": 10,
+     "pct": 100,
+     "type": "string",
+     "distinct": 9,
+     "samples": [
+      "5085516",
+      "5107818",
+      "5114015",
+      "5114978",
+      "5082161",
+      "5110785"
+     ],
+     "min": 5038305.0,
+     "max": 5114978.0,
+     "median": 5109301.5
+    }
+   }
+  },
+  "SPC-SKIP-POWER-CAPTURE": {
+   "rows": 1,
+   "params": {
+    "battery_available_energy": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "0.33"
+     ],
+     "min": 0.33,
+     "max": 0.33,
+     "median": 0.33
+    },
+    "battery_available_energy_0": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "0.33"
+     ],
+     "min": 0.33,
+     "max": 0.33,
+     "median": 0.33
+    },
+    "battery_id_0": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "67974"
+     ],
+     "min": 67974.0,
+     "max": 67974.0,
+     "median": 67974.0
+    },
+    "bike_name": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "5088142"
+     ],
+     "min": 5088142.0,
+     "max": 5088142.0,
+     "median": 5088142.0
+    },
+    "bike_remaining_mileage": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "13800"
+     ],
+     "min": 13800.0,
+     "max": 13800.0,
+     "median": 13800.0
+    },
+    "event": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "journey_end"
+     ]
+    },
+    "from_bms": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "from_cache": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "intent": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "153839300"
+     ],
+     "min": 153839300.0,
+     "max": 153839300.0,
+     "median": 153839300.0
+    },
+    "journey[]#": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "latitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "12.957591"
+     ],
+     "min": 12.9576,
+     "max": 12.9576,
+     "median": 12.9576
+    },
+    "longitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "77.70288"
+     ],
+     "min": 77.7029,
+     "max": 77.7029,
+     "median": 77.7029
+    },
+    "mcu_odo_reading_current": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "19626300"
+     ],
+     "min": 19626300.0,
+     "max": 19626300.0,
+     "median": 19626300.0
+    },
+    "skip_process": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "source": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "ltr_end_journey"
+     ]
+    },
+    "state": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "offline"
+     ]
+    },
+    "timestamp": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1782320357"
+     ],
+     "min": 1782320357.0,
+     "max": 1782320357.0,
+     "median": 1782320357.0
+    }
+   }
+  },
+  "SS-BATTERY-SWAP-FAILURE": {
+   "rows": 55,
+   "params": {
+    "can_close_seat": {
+     "present": 55,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "1",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "is_old_battery_removed": {
+     "present": 55,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "new_battery_qr_codes[]": {
+     "present": 31,
+     "pct": 56,
+     "type": "string",
+     "distinct": 31,
+     "samples": [
+      "ET007729",
+      "ET023907",
+      "ET047075",
+      "ET064246",
+      "ET000258",
+      "ET082766"
+     ]
+    },
+    "new_battery_qr_codes[]#": {
+     "present": 55,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "1",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "popup_code": {
+     "present": 55,
+     "pct": 100,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "SUCCESS_NEW_BATTERIES",
+      "INSERT_BATTERY",
+      "OPEN_SEAT_AGAIN"
+     ]
+    },
+    "swap_type": {
+     "present": 55,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    }
+   }
+  },
+  "SS-BATTERY-SWAP-SUCCESS": {
+   "rows": 84,
+   "params": {
+    "can_close_seat": {
+     "present": 84,
+     "pct": 100,
+     "type": "int",
+     "distinct": 3,
+     "samples": [
+      "2",
+      "1",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 2.0,
+     "median": 1.0
+    },
+    "is_old_battery_removed": {
+     "present": 84,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "new_battery_qr_codes[]": {
+     "present": 23,
+     "pct": 27,
+     "type": "string",
+     "distinct": 23,
+     "samples": [
+      "ET028245",
+      "ET007729",
+      "ET023907",
+      "ET047075",
+      "ET058453",
+      "ET000258"
+     ]
+    },
+    "new_battery_qr_codes[]#": {
+     "present": 84,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "1"
+     ],
+     "min": 0.0,
+     "max": 1.0,
+     "median": 0.0
+    },
+    "screen_code": {
+     "present": 84,
+     "pct": 100,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "ASK_FEEDBACK",
+      "CLOSE_SEAT",
+      "EXCHANGE_BATTERY"
+     ]
+    },
+    "swap_type": {
+     "present": 84,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    }
+   }
+  },
+  "SWAP-POWER-CAPTURE": {
+   "rows": 77,
+   "params": {
+    "battery_available_energy": {
+     "present": 77,
+     "pct": 100,
+     "type": "float",
+     "distinct": 35,
+     "samples": [
+      "0.89",
+      "0.98",
+      "0.95",
+      "0.31",
+      "0.24",
+      "0.07"
+     ],
+     "min": 0.04,
+     "max": 0.98,
+     "median": 0.87
+    },
+    "battery_available_energy_0": {
+     "present": 70,
+     "pct": 91,
+     "type": "float",
+     "distinct": 33,
+     "samples": [
+      "0.89",
+      "0.95",
+      "0.31",
+      "0.24",
+      "0.13",
+      "0.37"
+     ],
+     "min": 0.04,
+     "max": 0.98,
+     "median": 0.815
+    },
+    "battery_id_0": {
+     "present": 70,
+     "pct": 91,
+     "type": "int",
+     "distinct": 69,
+     "samples": [
+      "52569",
+      "32337",
+      "57850",
+      "49434",
+      "68130",
+      "59824"
+     ],
+     "min": 25370.0,
+     "max": 122518.0,
+     "median": 66000.0
+    },
+    "bike_name": {
+     "present": 77,
+     "pct": 100,
+     "type": "string",
+     "distinct": 76,
+     "samples": [
+      "5083242",
+      "5083383",
+      "5093602",
+      "5106905",
+      "5040963",
+      "5032715"
+     ],
+     "min": 5031767.0,
+     "max": 5116928.0,
+     "median": 5094159.0
+    },
+    "bike_remaining_mileage": {
+     "present": 70,
+     "pct": 91,
+     "type": "int",
+     "distinct": 53,
+     "samples": [
+      "48200",
+      "51700",
+      "14200",
+      "6800",
+      "5000",
+      "18400"
+     ],
+     "min": 0.0,
+     "max": 57500.0,
+     "median": 42650.0
+    },
+    "event": {
+     "present": 77,
+     "pct": 100,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "seat_close",
+      "seat_open",
+      "journey_start",
+      "journey_end"
+     ]
+    },
+    "from_bms": {
+     "present": 70,
+     "pct": 91,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "from_cache": {
+     "present": 70,
+     "pct": 91,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "false"
+     ]
+    },
+    "intent": {
+     "present": 70,
+     "pct": 91,
+     "type": "int",
+     "distinct": 70,
+     "samples": [
+      "56350392",
+      "56350372",
+      "56350437",
+      "56350486",
+      "56350001",
+      "56350481"
+     ],
+     "min": 56346832.0,
+     "max": 153870625.0,
+     "median": 56350398.5
+    },
+    "latitude": {
+     "present": 70,
+     "pct": 91,
+     "type": "float",
+     "distinct": 69,
+     "samples": [
+      "12.949481",
+      "12.985042",
+      "12.906258",
+      "19.165484",
+      "12.924126",
+      "19.04322"
+     ],
+     "min": 12.853,
+     "max": 28.7103,
+     "median": 18.2246
+    },
+    "longitude": {
+     "present": 70,
+     "pct": 91,
+     "type": "float",
+     "distinct": 69,
+     "samples": [
+      "77.697384",
+      "77.679368",
+      "77.637248",
+      "72.840456",
+      "77.618816",
+      "72.84236"
+     ],
+     "min": 72.8164,
+     "max": 78.4316,
+     "median": 77.4041
+    },
+    "mcu_odo_reading_current": {
+     "present": 70,
+     "pct": 91,
+     "type": "int",
+     "distinct": 69,
+     "samples": [
+      "17149200",
+      "70406400",
+      "9124200",
+      "25830000",
+      "842300",
+      "3683400"
+     ],
+     "min": 156500.0,
+     "max": 138713900.0,
+     "median": 22237350.0
+    },
+    "source": {
+     "present": 70,
+     "pct": 91,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "self_swap",
+      "ltr_start_journey",
+      "ltr_end_journey"
+     ]
+    },
+    "state": {
+     "present": 77,
+     "pct": 100,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "online",
+      "offline"
+     ]
+    },
+    "timestamp": {
+     "present": 77,
+     "pct": 100,
+     "type": "int",
+     "distinct": 27,
+     "samples": [
+      "1782320363",
+      "1782320362",
+      "1782320361",
+      "1782320359",
+      "1782320360",
+      "1782320358"
+     ],
+     "min": 1782320336.0,
+     "max": 1782320363.0,
+     "median": 1782320349.0
+    }
+   }
+  },
+  "TOKEN-CREATION-BREAK-TIME-BOOKING": {
+   "rows": 6,
+   "params": {
+    "bike_name": {
+     "present": 6,
+     "pct": 100,
+     "type": "string",
+     "distinct": 6,
+     "samples": [
+      "5100776",
+      "5100316",
+      "5096636",
+      "5101815",
+      "5102709",
+      "5097255"
+     ],
+     "min": 5096636.0,
+     "max": 5102709.0,
+     "median": 5100546.0
+    },
+    "end_time_diff": {
+     "present": 6,
+     "pct": 100,
+     "type": "int",
+     "distinct": 5,
+     "samples": [
+      "1836",
+      "39",
+      "46",
+      "48",
+      "57"
+     ],
+     "min": 39.0,
+     "max": 1836.0,
+     "median": 48.0
+    },
+    "latitude": {
+     "present": 6,
+     "pct": 100,
+     "type": "float",
+     "distinct": 6,
+     "samples": [
+      "28.5639248",
+      "12.8989047",
+      "12.8989248",
+      "28.542101",
+      "28.5421467",
+      "28.4280304"
+     ],
+     "min": 12.8989,
+     "max": 28.5639,
+     "median": 28.4851
+    },
+    "longitude": {
+     "present": 6,
+     "pct": 100,
+     "type": "float",
+     "distinct": 6,
+     "samples": [
+      "77.3335414",
+      "77.6749329",
+      "77.6749494",
+      "77.2561171",
+      "77.2562184",
+      "77.1065508"
+     ],
+     "min": 77.1066,
+     "max": 77.6749,
+     "median": 77.2949
+    },
+    "start_time_diff": {
+     "present": 6,
+     "pct": 100,
+     "type": "int",
+     "distinct": 5,
+     "samples": [
+      "36",
+      "-2661",
+      "-2654",
+      "-1752",
+      "-1743"
+     ],
+     "min": -2661.0,
+     "max": 36.0,
+     "median": -1752.0
+    },
+    "ymax_id": {
+     "present": 6,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "777",
+      "424",
+      "636",
+      "637"
+     ],
+     "min": 424.0,
+     "max": 777.0,
+     "median": 636.0
+    }
+   }
+  },
+  "YCT-CLOSE-YC-TOKEN": {
+   "rows": 2,
+   "params": {
+    "bike_name": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "5035232"
+     ],
+     "min": 5035232.0,
+     "max": 5035232.0,
+     "median": 5035232.0
+    },
+    "payload.action": {
+     "present": 1,
+     "pct": 50,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "close"
+     ]
+    },
+    "payload.current_bike_name": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "5035232"
+     ],
+     "min": 5035232.0,
+     "max": 5035232.0,
+     "median": 5035232.0
+    },
+    "payload.user_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "10387722"
+     ],
+     "min": 10387722.0,
+     "max": 10387722.0,
+     "median": 10387722.0
+    },
+    "reservation_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "7929942",
+      "7864272"
+     ],
+     "min": 7864272.0,
+     "max": 7929942.0,
+     "median": 7897107.0
+    },
+    "response.is_updated": {
+     "present": 2,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "false",
+      "true"
+     ]
+    },
+    "response.token_details.action_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7"
+     ],
+     "min": 7.0,
+     "max": 7.0,
+     "median": 7.0
+    },
+    "response.token_details.checkedIn_at": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1782311601"
+     ],
+     "min": 1782311601.0,
+     "max": 1782311601.0,
+     "median": 1782311601.0
+    },
+    "response.token_details.created_dt": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1782308705"
+     ],
+     "min": 1782308705.0,
+     "max": 1782308705.0,
+     "median": 1782308705.0
+    },
+    "response.token_details.expiry_at": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1782333000"
+     ],
+     "min": 1782333000.0,
+     "max": 1782333000.0,
+     "median": 1782333000.0
+    },
+    "response.token_details.feedback_state": {
+     "present": 1,
+     "pct": 50,
+     "type": "null",
+     "distinct": 1,
+     "samples": [
+      "null"
+     ]
+    },
+    "response.token_details.new_asset": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "5034735"
+     ],
+     "min": 5034735.0,
+     "max": 5034735.0,
+     "median": 5034735.0
+    },
+    "response.token_details.reservation_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7864272"
+     ],
+     "min": 7864272.0,
+     "max": 7864272.0,
+     "median": 7864272.0
+    },
+    "response.token_details.token_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1537381"
+     ],
+     "min": 1537381.0,
+     "max": 1537381.0,
+     "median": 1537381.0
+    },
+    "response.token_details.token_number": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "73"
+     ],
+     "min": 73.0,
+     "max": 73.0,
+     "median": 73.0
+    },
+    "response.token_details.token_status_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "3"
+     ],
+     "min": 3.0,
+     "max": 3.0,
+     "median": 3.0
+    },
+    "response.token_details.token_type_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "6"
+     ],
+     "min": 6.0,
+     "max": 6.0,
+     "median": 6.0
+    },
+    "response.token_details.user_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "10352987"
+     ],
+     "min": 10352987.0,
+     "max": 10352987.0,
+     "median": 10352987.0
+    },
+    "response.token_details.yz_id": {
+     "present": 1,
+     "pct": 50,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "8334"
+     ],
+     "min": 8334.0,
+     "max": 8334.0,
+     "median": 8334.0
+    },
+    "response.token_details.yz_latitude": {
+     "present": 1,
+     "pct": 50,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "12.909476"
+     ],
+     "min": 12.9095,
+     "max": 12.9095,
+     "median": 12.9095
+    },
+    "response.token_details.yz_longitude": {
+     "present": 1,
+     "pct": 50,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "77.628854"
+     ],
+     "min": 77.6289,
+     "max": 77.6289,
+     "median": 77.6289
+    },
+    "response.token_details.yz_name": {
+     "present": 1,
+     "pct": 50,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "Yulu Centre - HSR"
+     ]
+    },
+    "user_id": {
+     "present": 2,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "10387722",
+      "10352987"
+     ],
+     "min": 10352987.0,
+     "max": 10387722.0,
+     "median": 10370354.5
+    }
+   }
+  },
+  "YCT-CREATE-TOKEN": {
+   "rows": 1,
+   "params": {
+    "payload.reservation_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7867402"
+     ],
+     "min": 7867402.0,
+     "max": 7867402.0,
+     "median": 7867402.0
+    },
+    "source": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "CREATE-TOKEN-FROM-ISSUE-WITH-VEHICLE"
+     ]
+    }
+   }
+  },
+  "YCT-SWAP-PROVIDED": {
+   "rows": 1,
+   "params": {
+    "action_desc": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "Bike swap with Vehicle"
+     ]
+    },
+    "action_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "source": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "YUZEN"
+     ]
+    },
+    "yuzen_request.cust_user_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "8115361"
+     ],
+     "min": 8115361.0,
+     "max": 8115361.0,
+     "median": 8115361.0
+    },
+    "yuzen_request.request_type_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "yuzen_request.reservation_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "7884895"
+     ],
+     "min": 7884895.0,
+     "max": 7884895.0,
+     "median": 7884895.0
+    },
+    "yuzen_request.token_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1537645"
+     ],
+     "min": 1537645.0,
+     "max": 1537645.0,
+     "median": 1537645.0
+    },
+    "yuzen_request.yuzen_user_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "9746911"
+     ],
+     "min": 9746911.0,
+     "max": 9746911.0,
+     "median": 9746911.0
+    }
+   }
+  },
+  "YCT-TOKEN-STATUS": {
+   "rows": 213,
+   "params": {
+    "payload.latitude": {
+     "present": 204,
+     "pct": 96,
+     "type": "float",
+     "distinct": 178,
+     "samples": [
+      "19.2049605",
+      "18.9682387",
+      "19.0880067",
+      "12.9825222",
+      "18.9565884",
+      "28.5378202"
+     ],
+     "min": 8.709,
+     "max": 28.7292,
+     "median": 19.0479
+    },
+    "payload.longitude": {
+     "present": 204,
+     "pct": 96,
+     "type": "float",
+     "distinct": 178,
+     "samples": [
+      "72.8275626",
+      "72.8235361",
+      "72.90983",
+      "77.7600752",
+      "72.8212482",
+      "77.2647597"
+     ],
+     "min": 72.8122,
+     "max": 88.3848,
+     "median": 77.2082
+    },
+    "payload.reservation_id": {
+     "present": 186,
+     "pct": 87,
+     "type": "int",
+     "distinct": 142,
+     "samples": [
+      "7140333",
+      "7851252",
+      "7909975",
+      "7899319",
+      "7789781",
+      "7653646"
+     ],
+     "min": 0.0,
+     "max": 7929942.0,
+     "median": 7728392.0
+    },
+    "payload.status_scope[]": {
+     "present": 186,
+     "pct": 87,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "COMPLETED"
+     ]
+    },
+    "payload.status_scope[]#": {
+     "present": 186,
+     "pct": 87,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "3"
+     ],
+     "min": 3.0,
+     "max": 3.0,
+     "median": 3.0
+    },
+    "payload.user_id": {
+     "present": 186,
+     "pct": 87,
+     "type": "int",
+     "distinct": 154,
+     "samples": [
+      "7609716",
+      "9919415",
+      "10382606",
+      "10244058",
+      "7414285",
+      "10209868"
+     ],
+     "min": 522517.0,
+     "max": 10393713.0,
+     "median": 9676759.0
+    },
+    "response.action_id": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "0",
+      "7"
+     ],
+     "min": 0.0,
+     "max": 7.0,
+     "median": 0.0
+    },
+    "response.checkedIn_at": {
+     "present": 27,
+     "pct": 13,
+     "type": "int",
+     "distinct": 7,
+     "samples": [
+      "0",
+      "1782269895",
+      "1782320356",
+      "1782315791",
+      "1782311601",
+      "1782302426"
+     ],
+     "min": 0.0,
+     "max": 1782320356.0,
+     "median": 0.0
+    },
+    "response.checkin_enable": {
+     "present": 213,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "response.created_dt": {
+     "present": 27,
+     "pct": 13,
+     "type": "int",
+     "distinct": 18,
+     "samples": [
+      "1782302481",
+      "1782269895",
+      "1782312727",
+      "1782315481",
+      "1782312448",
+      "1782319974"
+     ],
+     "min": 1782269441.0,
+     "max": 1782320267.0,
+     "median": 1782308705.0
+    },
+    "response.expiry_at": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "1782333000",
+      "0"
+     ],
+     "min": 0.0,
+     "max": 1782333000.0,
+     "median": 0.0
+    },
+    "response.feedback_state": {
+     "present": 27,
+     "pct": 13,
+     "type": "null",
+     "distinct": 1,
+     "samples": [
+      "null"
+     ]
+    },
+    "response.inside_yc": {
+     "present": 25,
+     "pct": 12,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "response.pos_in_queue": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 5,
+     "samples": [
+      "0",
+      "1",
+      "2",
+      "10",
+      "5"
+     ],
+     "min": 0.0,
+     "max": 10.0,
+     "median": 0.0
+    },
+    "response.reservation_id": {
+     "present": 27,
+     "pct": 13,
+     "type": "int",
+     "distinct": 17,
+     "samples": [
+      "7611531",
+      "0",
+      "7566699",
+      "7656501",
+      "7884895",
+      "7890692"
+     ],
+     "min": 0.0,
+     "max": 7915062.0,
+     "median": 7864272.0
+    },
+    "response.token_id": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 19,
+     "samples": [
+      "1536744",
+      "1531802",
+      "0",
+      "1537670",
+      "1537906",
+      "1537645"
+     ],
+     "min": 0.0,
+     "max": 1538161.0,
+     "median": 0.0
+    },
+    "response.token_number": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 7,
+     "samples": [
+      "0",
+      "1",
+      "24",
+      "22",
+      "73",
+      "23"
+     ],
+     "min": 0.0,
+     "max": 73.0,
+     "median": 0.0
+    },
+    "response.token_status_id": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 5,
+     "samples": [
+      "2",
+      "7",
+      "0",
+      "6",
+      "3"
+     ],
+     "min": 0.0,
+     "max": 7.0,
+     "median": 0.0
+    },
+    "response.token_type_id": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 4,
+     "samples": [
+      "6",
+      "7",
+      "0",
+      "5"
+     ],
+     "min": 0.0,
+     "max": 7.0,
+     "median": 0.0
+    },
+    "response.user_id": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 19,
+     "samples": [
+      "10191919",
+      "10388440",
+      "0",
+      "9213351",
+      "9642904",
+      "8115361"
+     ],
+     "min": 0.0,
+     "max": 10389450.0,
+     "median": 0.0
+    },
+    "response.yz_id": {
+     "present": 213,
+     "pct": 100,
+     "type": "int",
+     "distinct": 7,
+     "samples": [
+      "0",
+      "7579",
+      "6882",
+      "8077",
+      "8334",
+      "8263"
+     ],
+     "min": 0.0,
+     "max": 8334.0,
+     "median": 0.0
+    },
+    "response.yz_latitude": {
+     "present": 27,
+     "pct": 13,
+     "type": "string",
+     "distinct": 7,
+     "samples": [
+      "",
+      "19.055980",
+      "28.5828848",
+      "19.065683557770505",
+      "12.909476",
+      "12.851298"
+     ],
+     "min": 12.8513,
+     "max": 28.5829,
+     "median": 19.056
+    },
+    "response.yz_longitude": {
+     "present": 27,
+     "pct": 13,
+     "type": "string",
+     "distinct": 7,
+     "samples": [
+      "",
+      "72.839589",
+      "77.2394477",
+      "73.02900595708141",
+      "77.628854",
+      "77.635967"
+     ],
+     "min": 72.8396,
+     "max": 77.636,
+     "median": 73.1008
+    },
+    "response.yz_name": {
+     "present": 213,
+     "pct": 100,
+     "type": "string",
+     "distinct": 8,
+     "samples": [
+      "Bikes not in Zone",
+      "Yulu Centre - Bandra Station",
+      "",
+      "Yulu Centre - Jangpura",
+      "Yulu Centre - Turbhe Warehouse",
+      "Yulu Centre - HSR"
+     ]
+    },
+    "source": {
+     "present": 213,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "TOKEN-CHECK"
+     ]
+    }
+   }
+  },
+  "YCT-YC-CHECK-RESPONSE": {
+   "rows": 9,
+   "params": {
+    "payload.billing_type_id": {
+     "present": 3,
+     "pct": 33,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "1"
+     ],
+     "min": 1.0,
+     "max": 1.0,
+     "median": 1.0
+    },
+    "payload.latitude": {
+     "present": 3,
+     "pct": 33,
+     "type": "float",
+     "distinct": 3,
+     "samples": [
+      "19.1135717",
+      "19.1136898",
+      "12.9040807"
+     ],
+     "min": 12.9041,
+     "max": 19.1137,
+     "median": 19.1136
+    },
+    "payload.longitude": {
+     "present": 3,
+     "pct": 33,
+     "type": "float",
+     "distinct": 3,
+     "samples": [
+      "72.8376489",
+      "72.8375825",
+      "77.6209519"
+     ],
+     "min": 72.8376,
+     "max": 77.621,
+     "median": 72.8376
+    },
+    "payload.reservation_id": {
+     "present": 3,
+     "pct": 33,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "0"
+     ],
+     "min": 0.0,
+     "max": 0.0,
+     "median": 0.0
+    },
+    "payload.token_yc_enabled": {
+     "present": 3,
+     "pct": 33,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "response": {
+     "present": 3,
+     "pct": 33,
+     "type": "null",
+     "distinct": 1,
+     "samples": [
+      "null"
+     ]
+    },
+    "response.cta_action": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "got_it",
+      "create_checkin"
+     ]
+    },
+    "response.cta_bg_color": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "#222222",
+      "#277DF1"
+     ]
+    },
+    "response.cta_color": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "#FFFFFF"
+     ]
+    },
+    "response.cta_enable": {
+     "present": 6,
+     "pct": 67,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "response.cta_text": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "Got it",
+      "Book token"
+     ]
+    },
+    "response.icon_url": {
+     "present": 3,
+     "pct": 33,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "https://assets.yulu.bike/2025/11/18/01/17/yulu2.png",
+      "https://assets.yulu.bike/2025/11/18/01/17/yulu3.png"
+     ]
+    },
+    "response.is_token_functional": {
+     "present": 3,
+     "pct": 33,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "response.show_cancel": {
+     "present": 3,
+     "pct": 33,
+     "type": "bool",
+     "distinct": 2,
+     "samples": [
+      "true",
+      "false"
+     ]
+    },
+    "response.sub_title": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "View token in get help",
+      "Yulu captain is here to assist you",
+      "Opens at 12:00 AM"
+     ]
+    },
+    "response.title": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 3,
+     "samples": [
+      "Token Booked",
+      "Book a token to get help",
+      "Yulu centre is closed"
+     ]
+    },
+    "response.token_id": {
+     "present": 3,
+     "pct": 33,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "1537906",
+      "1537645"
+     ],
+     "min": 1537645.0,
+     "max": 1537906.0,
+     "median": 1537645.0
+    },
+    "response.token_number": {
+     "present": 3,
+     "pct": 33,
+     "type": "int",
+     "distinct": 2,
+     "samples": [
+      "24",
+      "22"
+     ],
+     "min": 22.0,
+     "max": 24.0,
+     "median": 22.0
+    },
+    "response.yc_distance": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 2,
+     "samples": [
+      "You are at",
+      "you are at"
+     ]
+    },
+    "response.yc_latitude": {
+     "present": 6,
+     "pct": 67,
+     "type": "float",
+     "distinct": 4,
+     "samples": [
+      "28.5828848",
+      "19.065683557770505",
+      "12.909476",
+      "19.02429685758468"
+     ],
+     "min": 12.9095,
+     "max": 28.5829,
+     "median": 19.045
+    },
+    "response.yc_longitude": {
+     "present": 6,
+     "pct": 67,
+     "type": "float",
+     "distinct": 4,
+     "samples": [
+      "77.2394477",
+      "73.02900595708141",
+      "77.628854",
+      "73.1007619251423"
+     ],
+     "min": 73.029,
+     "max": 77.6289,
+     "median": 73.1008
+    },
+    "response.yc_name": {
+     "present": 6,
+     "pct": 67,
+     "type": "string",
+     "distinct": 4,
+     "samples": [
+      "Yulu Centre - Jangpura",
+      "Yulu Centre - Turbhe Warehouse",
+      "Yulu Centre - HSR",
+      "Yulu Centre - Kalamboli"
+     ]
+    },
+    "source": {
+     "present": 9,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "CREATE-TOKEN-FROM-CREATE-CHECKIN"
+     ]
+    }
+   }
+  },
+  "YUMA-WEBHOOK-DATA-BBCS-CACHE-DATA": {
+   "rows": 66,
+   "params": {
+    "bms_soc": {
+     "present": 66,
+     "pct": 100,
+     "type": "int/float",
+     "distinct": 32,
+     "samples": [
+      "100",
+      "34.5",
+      "96.5",
+      "17.5",
+      "40.5",
+      "14.5"
+     ],
+     "min": 5.0,
+     "max": 100.0,
+     "median": 95.0
+    },
+    "bms_soe": {
+     "present": 66,
+     "pct": 100,
+     "type": "int/float",
+     "distinct": 22,
+     "samples": [
+      "100",
+      "0",
+      "96.5",
+      "21.5",
+      "95.5",
+      "26"
+     ],
+     "min": 0.0,
+     "max": 100.0,
+     "median": 44.25
+    }
+   }
+  },
+  "YUMA-WEBHOOK-DATA-BCS-DATA": {
+   "rows": 65,
+   "params": {
+    "bms_soc": {
+     "present": 65,
+     "pct": 100,
+     "type": "int/float",
+     "distinct": 31,
+     "samples": [
+      "100",
+      "96.5",
+      "17.5",
+      "34.5",
+      "40.5",
+      "14.5"
+     ],
+     "min": 5.0,
+     "max": 100.0,
+     "median": 95.0
+    },
+    "bms_soe": {
+     "present": 65,
+     "pct": 100,
+     "type": "int/float",
+     "distinct": 21,
+     "samples": [
+      "100",
+      "96.5",
+      "0",
+      "21.5",
+      "95.5",
+      "26"
+     ],
+     "min": 0.0,
+     "max": 100.0,
+     "median": 46.0
+    }
+   }
+  },
+  "ZOMATO_API_CALL_RES": {
+   "rows": 1,
+   "params": {
+    "company": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "Zomato"
+     ]
+    },
+    "error.code": {
+     "present": 1,
+     "pct": 100,
+     "type": "int",
+     "distinct": 1,
+     "samples": [
+      "200"
+     ],
+     "min": 200.0,
+     "max": 200.0,
+     "median": 200.0
+    },
+    "error.error_code": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "OK_1"
+     ]
+    },
+    "error.message": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "OK"
+     ]
+    },
+    "fe_id": {
+     "present": 1,
+     "pct": 100,
+     "type": "string",
+     "distinct": 1,
+     "samples": [
+      "FE6261585"
+     ]
+    },
+    "is_rider_mature": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    },
+    "location.Latitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "19.149272"
+     ],
+     "min": 19.1493,
+     "max": 19.1493,
+     "median": 19.1493
+    },
+    "location.Longitude": {
+     "present": 1,
+     "pct": 100,
+     "type": "float",
+     "distinct": 1,
+     "samples": [
+      "72.819983"
+     ],
+     "min": 72.82,
+     "max": 72.82,
+     "median": 72.82
+    },
+    "valid": {
+     "present": 1,
+     "pct": 100,
+     "type": "bool",
+     "distinct": 1,
+     "samples": [
+      "true"
+     ]
+    }
+   }
+  }
+ },
+ "global_params": {
+  "action": {
+   "present": 692,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "unlock",
+    "lock"
+   ]
+  },
+  "action_desc": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "Bike swap with Vehicle"
+   ]
+  },
+  "action_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1"
+   ],
+   "min": 1.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "amount": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "70"
+   ],
+   "min": 70.0,
+   "max": 70.0,
+   "median": 70.0
+  },
+  "battery_available_energy": {
+   "present": 502,
+   "pct": 100,
+   "type": "float/int",
+   "distinct": 86,
+   "samples": [
+    "0.18",
+    "0.44",
+    "0.33",
+    "0.42",
+    "0.67",
+    "0.56"
+   ],
+   "min": 0.0,
+   "max": 0.98,
+   "median": 0.59
+  },
+  "battery_available_energy_0": {
+   "present": 149,
+   "pct": 100,
+   "type": "float",
+   "distinct": 35,
+   "samples": [
+    "0.89",
+    "0.98",
+    "0.95",
+    "0.31",
+    "0.24",
+    "0.13"
+   ],
+   "min": 0.04,
+   "max": 0.98,
+   "median": 0.77
+  },
+  "battery_count_event.bike_name": {
+   "present": 153,
+   "pct": 100,
+   "type": "string",
+   "distinct": 92,
+   "samples": [
+    "5040633",
+    "5092123",
+    "5087670",
+    "5107366",
+    "5100776",
+    "5109342"
+   ],
+   "min": 3001176.0,
+   "max": 5116645.0,
+   "median": 5096418.0
+  },
+  "battery_count_event.getAvailableBatteryData_final": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "battery_count_event.getAvailableBatteryData_final[]#": {
+   "present": 151,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "battery_count_event.getAvailableBatteryData_initial[]#": {
+   "present": 153,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1"
+   ],
+   "min": 1.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "battery_count_event.getAvailableBatteryData_initial[].charged_batteries": {
+   "present": 153,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "battery_count_event.getAvailableBatteryData_initial[].discharged_batteries": {
+   "present": 153,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "battery_count_event.getAvailableBatteryData_initial[].total_batteries": {
+   "present": 153,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "battery_count_event.latitude": {
+   "present": 153,
+   "pct": 100,
+   "type": "float",
+   "distinct": 118,
+   "samples": [
+    "19.2311917",
+    "19.05487",
+    "28.6395967",
+    "12.9983029",
+    "28.5639248",
+    "19.1251417"
+   ],
+   "min": 9.9843,
+   "max": 28.7216,
+   "median": 18.9706
+  },
+  "battery_count_event.longitude": {
+   "present": 153,
+   "pct": 100,
+   "type": "float",
+   "distinct": 117,
+   "samples": [
+    "72.8581017",
+    "72.8364637",
+    "77.4071517",
+    "77.6153984",
+    "77.3335414",
+    "72.8649967"
+   ],
+   "min": 72.8164,
+   "max": 88.3531,
+   "median": 77.4181
+  },
+  "battery_count_event.mre_bike": {
+   "present": 153,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "false"
+   ]
+  },
+  "battery_count_event.ymax_id": {
+   "present": 153,
+   "pct": 100,
+   "type": "int",
+   "distinct": 75,
+   "samples": [
+    "518",
+    "374",
+    "957",
+    "761",
+    "777",
+    "748"
+   ],
+   "min": 147.0,
+   "max": 1092.0,
+   "median": 636.0
+  },
+  "battery_id_0": {
+   "present": 149,
+   "pct": 100,
+   "type": "int",
+   "distinct": 77,
+   "samples": [
+    "52569",
+    "92650",
+    "32337",
+    "57850",
+    "49434",
+    "100490"
+   ],
+   "min": 25370.0,
+   "max": 122518.0,
+   "median": 67787.0
+  },
+  "beacon_enable": {
+   "present": 97,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "bg_change_available": {
+   "present": 2,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "bike": {
+   "present": 97,
+   "pct": 100,
+   "type": "string",
+   "distinct": 69,
+   "samples": [
+    "5083242",
+    "5108095",
+    "5089969",
+    "5035235",
+    "5093602",
+    "5106905"
+   ],
+   "min": 5031767.0,
+   "max": 5116928.0,
+   "median": 5097909.0
+  },
+  "bike_name": {
+   "present": 1016,
+   "pct": 100,
+   "type": "string/int",
+   "distinct": 389,
+   "samples": [
+    "5100867",
+    "5080726",
+    "5038305",
+    "5115466",
+    "5091259",
+    "5090020"
+   ],
+   "min": 5030476.0,
+   "max": 5116932.0,
+   "median": 5091203.0
+  },
+  "bike_odo_reading_before_mcu_swap": {
+   "present": 333,
+   "pct": 100,
+   "type": "int",
+   "distinct": 268,
+   "samples": [
+    "56701500",
+    "52333200",
+    "58755100",
+    "48577700",
+    "64930800",
+    "52386600"
+   ],
+   "min": 0.0,
+   "max": 131789600.0,
+   "median": 47150800.0
+  },
+  "bike_remaining_mileage": {
+   "present": 194,
+   "pct": 100,
+   "type": "int",
+   "distinct": 88,
+   "samples": [
+    "14000",
+    "13000",
+    "18500",
+    "8800",
+    "48200",
+    "53700"
+   ],
+   "min": 0.0,
+   "max": 57500.0,
+   "median": 17600.0
+  },
+  "bms_soc": {
+   "present": 131,
+   "pct": 100,
+   "type": "int/float",
+   "distinct": 32,
+   "samples": [
+    "100",
+    "34.5",
+    "96.5",
+    "17.5",
+    "40.5",
+    "14.5"
+   ],
+   "min": 5.0,
+   "max": 100.0,
+   "median": 95.0
+  },
+  "bms_soe": {
+   "present": 131,
+   "pct": 100,
+   "type": "int/float",
+   "distinct": 22,
+   "samples": [
+    "100",
+    "0",
+    "96.5",
+    "21.5",
+    "95.5",
+    "26"
+   ],
+   "min": 0.0,
+   "max": 100.0,
+   "median": 46.0
+  },
+  "brpa_id": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "6920723",
+    "7015670"
+   ],
+   "min": 6920723.0,
+   "max": 7015670.0,
+   "median": 6968196.5
+  },
+  "brr_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "185449912"
+   ],
+   "min": 185449912.0,
+   "max": 185449912.0,
+   "median": 185449912.0
+  },
+  "can_close_seat": {
+   "present": 182,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "2",
+    "1",
+    "0"
+   ],
+   "min": 0.0,
+   "max": 2.0,
+   "median": 1.0
+  },
+  "combined_battery_available_energy": {
+   "present": 78,
+   "pct": 100,
+   "type": "float",
+   "distinct": 35,
+   "samples": [
+    "0.89",
+    "0.98",
+    "0.95",
+    "0.24",
+    "0.31",
+    "0.07"
+   ],
+   "min": 0.04,
+   "max": 0.98,
+   "median": 0.815
+  },
+  "company": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "Zomato"
+   ]
+  },
+  "cost": {
+   "present": 4,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "10"
+   ],
+   "min": 10.0,
+   "max": 10.0,
+   "median": 10.0
+  },
+  "days_max": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "7"
+   ],
+   "min": 7.0,
+   "max": 7.0,
+   "median": 7.0
+  },
+  "end_time_diff": {
+   "present": 6,
+   "pct": 100,
+   "type": "int",
+   "distinct": 5,
+   "samples": [
+    "1836",
+    "39",
+    "46",
+    "48",
+    "57"
+   ],
+   "min": 39.0,
+   "max": 1836.0,
+   "median": 48.0
+  },
+  "error.code": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "200"
+   ],
+   "min": 200.0,
+   "max": 200.0,
+   "median": 200.0
+  },
+  "error.error_code": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "OK_1"
+   ]
+  },
+  "error.message": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "OK"
+   ]
+  },
+  "event": {
+   "present": 156,
+   "pct": 100,
+   "type": "string",
+   "distinct": 4,
+   "samples": [
+    "seat_close",
+    "seat_open",
+    "journey_start",
+    "journey_end"
+   ]
+  },
+  "existing_brr_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "185411339"
+   ],
+   "min": 185411339.0,
+   "max": 185411339.0,
+   "median": 185411339.0
+  },
+  "fault[]": {
+   "present": 20,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "11",
+    "4"
+   ],
+   "min": 4.0,
+   "max": 11.0,
+   "median": 11.0
+  },
+  "fault[]#": {
+   "present": 97,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "1",
+    "0",
+    "2"
+   ],
+   "min": 0.0,
+   "max": 2.0,
+   "median": 0.0
+  },
+  "fe_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "FE6261585"
+   ]
+  },
+  "final_action": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "rsa_manual"
+   ]
+  },
+  "free_bike_swaps": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1"
+   ],
+   "min": 1.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "from_bms": {
+   "present": 149,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "from_cache": {
+   "present": 149,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "false"
+   ]
+  },
+  "group_id": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "185449884",
+    "185449856"
+   ],
+   "min": 185449856.0,
+   "max": 185449884.0,
+   "median": 185449870.0
+  },
+  "hold_counts[]#": {
+   "present": 72,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "0",
+    "1"
+   ],
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  },
+  "hold_counts[].hold_count": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "2"
+   ],
+   "min": 2.0,
+   "max": 2.0,
+   "median": 2.0
+  },
+  "hold_counts[].slot_id": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "4658"
+   ],
+   "min": 4658.0,
+   "max": 4658.0,
+   "median": 4658.0
+  },
+  "intent": {
+   "present": 141,
+   "pct": 100,
+   "type": "int",
+   "distinct": 71,
+   "samples": [
+    "56350392",
+    "56350372",
+    "56350437",
+    "56350486",
+    "56350001",
+    "56350481"
+   ],
+   "min": 56346832.0,
+   "max": 153870625.0,
+   "median": 56350399.0
+  },
+  "is_free_swap": {
+   "present": 46,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "is_old_battery_removed": {
+   "present": 182,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "is_rider_mature": {
+   "present": 1,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "jd_units_to_deduct": {
+   "present": 340,
+   "pct": 100,
+   "type": "string",
+   "distinct": 47,
+   "samples": [
+    "0.00",
+    "50.00",
+    "30.00",
+    "20.00",
+    "360.00",
+    "130.00"
+   ],
+   "min": -280.0,
+   "max": 1690.0,
+   "median": 0.0
+  },
+  "journey[]#": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "journey_id": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "153839300",
+    "153835555"
+   ],
+   "min": 153835555.0,
+   "max": 153839300.0,
+   "median": 153837427.5
+  },
+  "kms_to_deduct": {
+   "present": 2,
+   "pct": 100,
+   "type": "float/int",
+   "distinct": 2,
+   "samples": [
+    "47.5",
+    "91"
+   ],
+   "min": 47.5,
+   "max": 91.0,
+   "median": 69.25
+  },
+  "latitude": {
+   "present": 215,
+   "pct": 100,
+   "type": "float",
+   "distinct": 130,
+   "samples": [
+    "19.130085",
+    "19.1251417",
+    "12.9983029",
+    "28.5639248",
+    "12.949481",
+    "12.9695095"
+   ],
+   "min": 9.9844,
+   "max": 30.6487,
+   "median": 17.4784
+  },
+  "live_journey_id": {
+   "present": 340,
+   "pct": 100,
+   "type": "int",
+   "distinct": 274,
+   "samples": [
+    "153862758",
+    "153863027",
+    "153845836",
+    "153844816",
+    "153835945",
+    "153859101"
+   ],
+   "min": 153818331.0,
+   "max": 153870621.0,
+   "median": 153842750.0
+  },
+  "location.Latitude": {
+   "present": 1,
+   "pct": 100,
+   "type": "float",
+   "distinct": 1,
+   "samples": [
+    "19.149272"
+   ],
+   "min": 19.1493,
+   "max": 19.1493,
+   "median": 19.1493
+  },
+  "location.Longitude": {
+   "present": 1,
+   "pct": 100,
+   "type": "float",
+   "distinct": 1,
+   "samples": [
+    "72.819983"
+   ],
+   "min": 72.82,
+   "max": 72.82,
+   "median": 72.82
+  },
+  "location_status_id": {
+   "present": 3,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "12",
+    "5"
+   ],
+   "min": 5.0,
+   "max": 12.0,
+   "median": 12.0
+  },
+  "longitude": {
+   "present": 215,
+   "pct": 100,
+   "type": "float",
+   "distinct": 130,
+   "samples": [
+    "72.816435",
+    "72.8649967",
+    "77.6153984",
+    "77.3335414",
+    "77.697384",
+    "77.649243"
+   ],
+   "min": 72.8164,
+   "max": 88.3814,
+   "median": 77.5927
+  },
+  "mcu_odo_reading_at_swap": {
+   "present": 333,
+   "pct": 100,
+   "type": "int",
+   "distinct": 260,
+   "samples": [
+    "22709800",
+    "16427400",
+    "29150500",
+    "28666200",
+    "1594200",
+    "15947600"
+   ],
+   "min": 0.0,
+   "max": 69607600.0,
+   "median": 17001500.0
+  },
+  "mcu_odo_reading_current": {
+   "present": 828,
+   "pct": 100,
+   "type": "int",
+   "distinct": 361,
+   "samples": [
+    "46824000",
+    "5263300",
+    "3201500",
+    "2769100",
+    "22809800",
+    "16418200"
+   ],
+   "min": 0.0,
+   "max": 138713900.0,
+   "median": 21095400.0
+  },
+  "mode": {
+   "present": 97,
+   "pct": 100,
+   "type": "string",
+   "distinct": 3,
+   "samples": [
+    "PARK",
+    "SWAP",
+    "FAULT"
+   ]
+  },
+  "new_battery_qr_codes[]": {
+   "present": 60,
+   "pct": 100,
+   "type": "string",
+   "distinct": 37,
+   "samples": [
+    "ET007729",
+    "ET023907",
+    "ET047075",
+    "ET028245",
+    "ET064246",
+    "ET000258"
+   ]
+  },
+  "new_battery_qr_codes[]#": {
+   "present": 182,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "0",
+    "1"
+   ],
+   "min": 0.0,
+   "max": 1.0,
+   "median": 0.0
+  },
+  "odo_current_flow": {
+   "present": 346,
+   "pct": 100,
+   "type": "int",
+   "distinct": 278,
+   "samples": [
+    "22809800",
+    "30078100",
+    "29206600",
+    "28983800",
+    "3201500",
+    "16418200"
+   ],
+   "min": 96600.0,
+   "max": 69709500.0,
+   "median": 21433200.0
+  },
+  "odo_new_table": {
+   "present": 346,
+   "pct": 100,
+   "type": "int/null",
+   "distinct": 269,
+   "samples": [
+    "56801500",
+    "64298800",
+    "58811200",
+    "48895300",
+    "66538100",
+    "52857200"
+   ],
+   "min": 5373500.0,
+   "max": 132147300.0,
+   "median": 48180900.0
+  },
+  "old_bms": {
+   "present": 97,
+   "pct": 100,
+   "type": "string",
+   "distinct": 68,
+   "samples": [
+    "00050442EA51860B",
+    "0000000000000000",
+    "00050442E84180DC",
+    "00050442E5916260",
+    "00050442D9A12362",
+    "00050442F2E1A036"
+   ],
+   "min": 0.0,
+   "max": 5044317312773.0,
+   "median": 5044311864066.5
+  },
+  "old_soc": {
+   "present": 97,
+   "pct": 100,
+   "type": "string",
+   "distinct": 28,
+   "samples": [
+    "100",
+    "0",
+    "30",
+    "31",
+    "97",
+    "35"
+   ],
+   "min": 0.0,
+   "max": 100.0,
+   "median": 31.0
+  },
+  "payload.action": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "close"
+   ]
+  },
+  "payload.bike_name": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "5107207"
+   ],
+   "min": 5107207.0,
+   "max": 5107207.0,
+   "median": 5107207.0
+  },
+  "payload.billing_type_id": {
+   "present": 3,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1"
+   ],
+   "min": 1.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "payload.current_bike_name": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "5035232"
+   ],
+   "min": 5035232.0,
+   "max": 5035232.0,
+   "median": 5035232.0
+  },
+  "payload.latitude": {
+   "present": 208,
+   "pct": 100,
+   "type": "float",
+   "distinct": 181,
+   "samples": [
+    "19.1135717",
+    "19.2049605",
+    "18.9682387",
+    "19.0880067",
+    "12.9825222",
+    "18.9565884"
+   ],
+   "min": 8.709,
+   "max": 28.7292,
+   "median": 19.0479
+  },
+  "payload.longitude": {
+   "present": 208,
+   "pct": 100,
+   "type": "float",
+   "distinct": 181,
+   "samples": [
+    "72.8376489",
+    "72.8275626",
+    "72.8235361",
+    "72.90983",
+    "77.7600752",
+    "72.8212482"
+   ],
+   "min": 72.8122,
+   "max": 88.3848,
+   "median": 77.2082
+  },
+  "payload.order_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "7867402"
+   ],
+   "min": 7867402.0,
+   "max": 7867402.0,
+   "median": 7867402.0
+  },
+  "payload.reservation_id": {
+   "present": 190,
+   "pct": 100,
+   "type": "int",
+   "distinct": 143,
+   "samples": [
+    "0",
+    "7140333",
+    "7851252",
+    "7909975",
+    "7899319",
+    "7789781"
+   ],
+   "min": 0.0,
+   "max": 7929942.0,
+   "median": 7726502.5
+  },
+  "payload.source_type_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "3"
+   ],
+   "min": 3.0,
+   "max": 3.0,
+   "median": 3.0
+  },
+  "payload.status_scope[]": {
+   "present": 186,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "COMPLETED"
+   ]
+  },
+  "payload.status_scope[]#": {
+   "present": 186,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "3"
+   ],
+   "min": 3.0,
+   "max": 3.0,
+   "median": 3.0
+  },
+  "payload.token_yc_enabled": {
+   "present": 3,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "payload.user_id": {
+   "present": 187,
+   "pct": 100,
+   "type": "int",
+   "distinct": 154,
+   "samples": [
+    "7609716",
+    "9919415",
+    "10382606",
+    "10244058",
+    "7414285",
+    "10209868"
+   ],
+   "min": 522517.0,
+   "max": 10393713.0,
+   "median": 9686292.0
+  },
+  "ping_duration": {
+   "present": 45,
+   "pct": 100,
+   "type": "int",
+   "distinct": 25,
+   "samples": [
+    "9",
+    "10",
+    "5",
+    "16",
+    "417",
+    "14"
+   ],
+   "min": 0.0,
+   "max": 3527.0,
+   "median": 12.0
+  },
+  "plan_id": {
+   "present": 4,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "21734"
+   ],
+   "min": 21734.0,
+   "max": 21734.0,
+   "median": 21734.0
+  },
+  "popup_code": {
+   "present": 72,
+   "pct": 100,
+   "type": "string",
+   "distinct": 5,
+   "samples": [
+    "SUCCESS_NEW_BATTERIES",
+    "OPEN_SEAT_AGAIN",
+    "INSERT_BATTERY",
+    "INSERT_BATTERY_INTO_DIY_UNIT",
+    "DEFAULT"
+   ]
+  },
+  "promo_amount": {
+   "present": 2,
+   "pct": 100,
+   "type": "float/int",
+   "distinct": 2,
+   "samples": [
+    "47.5",
+    "91"
+   ],
+   "min": 47.5,
+   "max": 91.0,
+   "median": 69.25
+  },
+  "reason": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "No fault detected, manual RSA suggested"
+   ]
+  },
+  "request_id": {
+   "present": 99,
+   "pct": 100,
+   "type": "string/int",
+   "distinct": 71,
+   "samples": [
+    "185449665",
+    "185449823",
+    "185449945",
+    "185449940",
+    "185449599",
+    "185449931"
+   ],
+   "min": 185438324.0,
+   "max": 185449945.0,
+   "median": 185449834.0
+  },
+  "reservation_id": {
+   "present": 742,
+   "pct": 100,
+   "type": "int",
+   "distinct": 326,
+   "samples": [
+    "7923955",
+    "5880009",
+    "7501040",
+    "7653646",
+    "7899319",
+    "5937695"
+   ],
+   "min": 2713973.0,
+   "max": 7929942.0,
+   "median": 7801747.5
+  },
+  "resolved_counts[]#": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "2",
+    "1",
+    "3"
+   ],
+   "min": 1.0,
+   "max": 3.0,
+   "median": 1.0
+  },
+  "resolved_counts[].bike_count": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 4,
+   "samples": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "min": 0.0,
+   "max": 3.0,
+   "median": 0.0
+  },
+  "resolved_counts[].by_category.5.by_bbg[]#": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "1",
+    "3",
+    "2"
+   ],
+   "min": 1.0,
+   "max": 3.0,
+   "median": 1.0
+  },
+  "resolved_counts[].by_category.5.by_bbg[].bbg": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "1",
+    "2",
+    "3"
+   ],
+   "min": 1.0,
+   "max": 3.0,
+   "median": 1.0
+  },
+  "resolved_counts[].by_category.5.by_bbg[].count": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "0",
+    "3",
+    "1"
+   ],
+   "min": 0.0,
+   "max": 3.0,
+   "median": 0.0
+  },
+  "resolved_counts[].by_category.5.by_bbg[].slot_id": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 23,
+   "samples": [
+    "4680",
+    "4652",
+    "4669",
+    "4670",
+    "4619",
+    "4707"
+   ],
+   "min": 4617.0,
+   "max": 4722.0,
+   "median": 4680.0
+  },
+  "resolved_counts[].by_category.5.total": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 4,
+   "samples": [
+    "0",
+    "1",
+    "3",
+    "2"
+   ],
+   "min": 0.0,
+   "max": 3.0,
+   "median": 0.0
+  },
+  "resolved_counts[].by_category.6.by_bbg[]#": {
+   "present": 4,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "resolved_counts[].by_category.6.total": {
+   "present": 4,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "resolved_counts[].zone_id": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 18,
+   "samples": [
+    "6975",
+    "7506",
+    "8334",
+    "8027",
+    "6882",
+    "7823"
+   ],
+   "min": 6882.0,
+   "max": 8366.0,
+   "median": 7506.0
+  },
+  "response": {
+   "present": 3,
+   "pct": 100,
+   "type": "null",
+   "distinct": 1,
+   "samples": [
+    "null"
+   ]
+  },
+  "response.action_id": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "0",
+    "7"
+   ],
+   "min": 0.0,
+   "max": 7.0,
+   "median": 0.0
+  },
+  "response.checkedIn_at": {
+   "present": 27,
+   "pct": 100,
+   "type": "int",
+   "distinct": 7,
+   "samples": [
+    "0",
+    "1782269895",
+    "1782320356",
+    "1782315791",
+    "1782311601",
+    "1782302426"
+   ],
+   "min": 0.0,
+   "max": 1782320356.0,
+   "median": 0.0
+  },
+  "response.checkin_enable": {
+   "present": 213,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "response.created_dt": {
+   "present": 27,
+   "pct": 100,
+   "type": "int",
+   "distinct": 18,
+   "samples": [
+    "1782302481",
+    "1782269895",
+    "1782312727",
+    "1782315481",
+    "1782312448",
+    "1782319974"
+   ],
+   "min": 1782269441.0,
+   "max": 1782320267.0,
+   "median": 1782308705.0
+  },
+  "response.cta_action": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "got_it",
+    "create_checkin"
+   ]
+  },
+  "response.cta_bg_color": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "#222222",
+    "#277DF1"
+   ]
+  },
+  "response.cta_button_action": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "rsa_manual"
+   ]
+  },
+  "response.cta_button_color": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "#277DF1"
+   ]
+  },
+  "response.cta_button_text": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "Call"
+   ]
+  },
+  "response.cta_color": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "#FFFFFF"
+   ]
+  },
+  "response.cta_enable": {
+   "present": 6,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "response.cta_text": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "Got it",
+    "Book token"
+   ]
+  },
+  "response.expiry_at": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "1782333000",
+    "0"
+   ],
+   "min": 0.0,
+   "max": 1782333000.0,
+   "median": 0.0
+  },
+  "response.feedback_state": {
+   "present": 27,
+   "pct": 100,
+   "type": "null",
+   "distinct": 1,
+   "samples": [
+    "null"
+   ]
+  },
+  "response.icon_url": {
+   "present": 3,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "https://assets.yulu.bike/2025/11/18/01/17/yulu2.png",
+    "https://assets.yulu.bike/2025/11/18/01/17/yulu3.png"
+   ]
+  },
+  "response.inside_yc": {
+   "present": 25,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "response.is_fault_found": {
+   "present": 1,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "false"
+   ]
+  },
+  "response.is_token_functional": {
+   "present": 3,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "response.is_updated": {
+   "present": 2,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "false",
+    "true"
+   ]
+  },
+  "response.lottie_type_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "0"
+   ],
+   "min": 0.0,
+   "max": 0.0,
+   "median": 0.0
+  },
+  "response.pos_in_queue": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 5,
+   "samples": [
+    "0",
+    "1",
+    "2",
+    "10",
+    "5"
+   ],
+   "min": 0.0,
+   "max": 10.0,
+   "median": 0.0
+  },
+  "response.reservation_id": {
+   "present": 27,
+   "pct": 100,
+   "type": "int",
+   "distinct": 17,
+   "samples": [
+    "7611531",
+    "0",
+    "7566699",
+    "7656501",
+    "7884895",
+    "7890692"
+   ],
+   "min": 0.0,
+   "max": 7915062.0,
+   "median": 7864272.0
+  },
+  "response.show_cancel": {
+   "present": 3,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 2,
+   "samples": [
+    "true",
+    "false"
+   ]
+  },
+  "response.sub_title": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 3,
+   "samples": [
+    "View token in get help",
+    "Yulu captain is here to assist you",
+    "Opens at 12:00 AM"
+   ]
+  },
+  "response.subtitle": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "We will try our best to assist you"
+   ]
+  },
+  "response.subtitle_color": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "#414141"
+   ]
+  },
+  "response.title": {
+   "present": 7,
+   "pct": 100,
+   "type": "string",
+   "distinct": 4,
+   "samples": [
+    "Token Booked",
+    "Call for road side assitance",
+    "Book a token to get help",
+    "Yulu centre is closed"
+   ]
+  },
+  "response.title_color": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "#1D1D1D"
+   ]
+  },
+  "response.token_details.action_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "7"
+   ],
+   "min": 7.0,
+   "max": 7.0,
+   "median": 7.0
+  },
+  "response.token_details.checkedIn_at": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1782311601"
+   ],
+   "min": 1782311601.0,
+   "max": 1782311601.0,
+   "median": 1782311601.0
+  },
+  "response.token_details.created_dt": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1782308705"
+   ],
+   "min": 1782308705.0,
+   "max": 1782308705.0,
+   "median": 1782308705.0
+  },
+  "response.token_details.expiry_at": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1782333000"
+   ],
+   "min": 1782333000.0,
+   "max": 1782333000.0,
+   "median": 1782333000.0
+  },
+  "response.token_details.feedback_state": {
+   "present": 1,
+   "pct": 100,
+   "type": "null",
+   "distinct": 1,
+   "samples": [
+    "null"
+   ]
+  },
+  "response.token_details.new_asset": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "5034735"
+   ],
+   "min": 5034735.0,
+   "max": 5034735.0,
+   "median": 5034735.0
+  },
+  "response.token_details.reservation_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "7864272"
+   ],
+   "min": 7864272.0,
+   "max": 7864272.0,
+   "median": 7864272.0
+  },
+  "response.token_details.token_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1537381"
+   ],
+   "min": 1537381.0,
+   "max": 1537381.0,
+   "median": 1537381.0
+  },
+  "response.token_details.token_number": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "73"
+   ],
+   "min": 73.0,
+   "max": 73.0,
+   "median": 73.0
+  },
+  "response.token_details.token_status_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "3"
+   ],
+   "min": 3.0,
+   "max": 3.0,
+   "median": 3.0
+  },
+  "response.token_details.token_type_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "6"
+   ],
+   "min": 6.0,
+   "max": 6.0,
+   "median": 6.0
+  },
+  "response.token_details.user_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "10352987"
+   ],
+   "min": 10352987.0,
+   "max": 10352987.0,
+   "median": 10352987.0
+  },
+  "response.token_details.yz_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "8334"
+   ],
+   "min": 8334.0,
+   "max": 8334.0,
+   "median": 8334.0
+  },
+  "response.token_details.yz_latitude": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "12.909476"
+   ],
+   "min": 12.9095,
+   "max": 12.9095,
+   "median": 12.9095
+  },
+  "response.token_details.yz_longitude": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "77.628854"
+   ],
+   "min": 77.6289,
+   "max": 77.6289,
+   "median": 77.6289
+  },
+  "response.token_details.yz_name": {
+   "present": 1,
+   "pct": 100,
+   "type": "string",
+   "distinct": 1,
+   "samples": [
+    "Yulu Centre - HSR"
+   ]
+  },
+  "response.token_id": {
+   "present": 216,
+   "pct": 100,
+   "type": "int",
+   "distinct": 19,
+   "samples": [
+    "1536744",
+    "1531802",
+    "0",
+    "1537670",
+    "1537906",
+    "1537645"
+   ],
+   "min": 0.0,
+   "max": 1538161.0,
+   "median": 0.0
+  },
+  "response.token_number": {
+   "present": 216,
+   "pct": 100,
+   "type": "int",
+   "distinct": 7,
+   "samples": [
+    "0",
+    "1",
+    "24",
+    "22",
+    "73",
+    "23"
+   ],
+   "min": 0.0,
+   "max": 73.0,
+   "median": 0.0
+  },
+  "response.token_status_id": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 5,
+   "samples": [
+    "2",
+    "7",
+    "0",
+    "6",
+    "3"
+   ],
+   "min": 0.0,
+   "max": 7.0,
+   "median": 0.0
+  },
+  "response.token_type_id": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 4,
+   "samples": [
+    "6",
+    "7",
+    "0",
+    "5"
+   ],
+   "min": 0.0,
+   "max": 7.0,
+   "median": 0.0
+  },
+  "response.user_id": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 19,
+   "samples": [
+    "10191919",
+    "10388440",
+    "0",
+    "9213351",
+    "9642904",
+    "8115361"
+   ],
+   "min": 0.0,
+   "max": 10389450.0,
+   "median": 0.0
+  },
+  "response.yc_distance": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "You are at",
+    "you are at"
+   ]
+  },
+  "response.yc_latitude": {
+   "present": 6,
+   "pct": 100,
+   "type": "float",
+   "distinct": 4,
+   "samples": [
+    "28.5828848",
+    "19.065683557770505",
+    "12.909476",
+    "19.02429685758468"
+   ],
+   "min": 12.9095,
+   "max": 28.5829,
+   "median": 19.045
+  },
+  "response.yc_longitude": {
+   "present": 6,
+   "pct": 100,
+   "type": "float",
+   "distinct": 4,
+   "samples": [
+    "77.2394477",
+    "73.02900595708141",
+    "77.628854",
+    "73.1007619251423"
+   ],
+   "min": 73.029,
+   "max": 77.6289,
+   "median": 73.1008
+  },
+  "response.yc_name": {
+   "present": 6,
+   "pct": 100,
+   "type": "string",
+   "distinct": 4,
+   "samples": [
+    "Yulu Centre - Jangpura",
+    "Yulu Centre - Turbhe Warehouse",
+    "Yulu Centre - HSR",
+    "Yulu Centre - Kalamboli"
+   ]
+  },
+  "response.yz_id": {
+   "present": 213,
+   "pct": 100,
+   "type": "int",
+   "distinct": 7,
+   "samples": [
+    "0",
+    "7579",
+    "6882",
+    "8077",
+    "8334",
+    "8263"
+   ],
+   "min": 0.0,
+   "max": 8334.0,
+   "median": 0.0
+  },
+  "response.yz_latitude": {
+   "present": 27,
+   "pct": 100,
+   "type": "string",
+   "distinct": 7,
+   "samples": [
+    "",
+    "19.055980",
+    "28.5828848",
+    "19.065683557770505",
+    "12.909476",
+    "12.851298"
+   ],
+   "min": 12.8513,
+   "max": 28.5829,
+   "median": 19.056
+  },
+  "response.yz_longitude": {
+   "present": 27,
+   "pct": 100,
+   "type": "string",
+   "distinct": 7,
+   "samples": [
+    "",
+    "72.839589",
+    "77.2394477",
+    "73.02900595708141",
+    "77.628854",
+    "77.635967"
+   ],
+   "min": 72.8396,
+   "max": 77.636,
+   "median": 73.1008
+  },
+  "response.yz_name": {
+   "present": 213,
+   "pct": 100,
+   "type": "string",
+   "distinct": 8,
+   "samples": [
+    "Bikes not in Zone",
+    "Yulu Centre - Bandra Station",
+    "",
+    "Yulu Centre - Jangpura",
+    "Yulu Centre - Turbhe Warehouse",
+    "Yulu Centre - HSR"
+   ]
+  },
+  "rider_user_id": {
+   "present": 694,
+   "pct": 100,
+   "type": "int",
+   "distinct": 278,
+   "samples": [
+    "10390037",
+    "9263310",
+    "9624856",
+    "10209868",
+    "10244058",
+    "5980956"
+   ],
+   "min": 522517.0,
+   "max": 10392906.0,
+   "median": 9686292.0
+  },
+  "rsa_active": {
+   "present": 1,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "screen_code": {
+   "present": 110,
+   "pct": 100,
+   "type": "string",
+   "distinct": 5,
+   "samples": [
+    "ASK_FEEDBACK",
+    "OPEN_SEAT",
+    "EXCHANGE_BATTERY",
+    "CLOSE_SEAT",
+    "SCAN_DIY_UNIT_QR"
+   ]
+  },
+  "skip_process": {
+   "present": 79,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "false"
+   ]
+  },
+  "slot_counts[]#": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 4,
+   "samples": [
+    "1",
+    "2",
+    "4",
+    "3"
+   ],
+   "min": 1.0,
+   "max": 4.0,
+   "median": 1.0
+  },
+  "slot_counts[].bike_billing_group": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 3,
+   "samples": [
+    "1",
+    "2",
+    "3"
+   ],
+   "min": 1.0,
+   "max": 3.0,
+   "median": 1.0
+  },
+  "slot_counts[].bike_category": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "5"
+   ],
+   "min": 5.0,
+   "max": 5.0,
+   "median": 5.0
+  },
+  "slot_counts[].raw_available_count": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "0",
+    "5"
+   ],
+   "min": 0.0,
+   "max": 5.0,
+   "median": 0.0
+  },
+  "slot_counts[].slot_id": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 16,
+   "samples": [
+    "4680",
+    "4652",
+    "4669",
+    "4704",
+    "4651",
+    "4687"
+   ],
+   "min": 4623.0,
+   "max": 4735.0,
+   "median": 4680.0
+  },
+  "slot_counts[].yz_id": {
+   "present": 92,
+   "pct": 100,
+   "type": "int",
+   "distinct": 14,
+   "samples": [
+    "6975",
+    "7506",
+    "8334",
+    "6592",
+    "7823",
+    "3069"
+   ],
+   "min": 3069.0,
+   "max": 8366.0,
+   "median": 6975.0
+  },
+  "source": {
+   "present": 555,
+   "pct": 100,
+   "type": "string",
+   "distinct": 11,
+   "samples": [
+    "CREATE-TOKEN-FROM-CREATE-CHECKIN",
+    "TOKEN-CHECK",
+    "resolveSlotCountsV2",
+    "getSlotBikeCountsV2",
+    "self_swap",
+    "ltr_start_journey"
+   ]
+  },
+  "source_type_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "3"
+   ],
+   "min": 3.0,
+   "max": 3.0,
+   "median": 3.0
+  },
+  "start_time_diff": {
+   "present": 6,
+   "pct": 100,
+   "type": "int",
+   "distinct": 5,
+   "samples": [
+    "36",
+    "-2661",
+    "-2654",
+    "-1752",
+    "-1743"
+   ],
+   "min": -2661.0,
+   "max": 36.0,
+   "median": -1752.0
+  },
+  "state": {
+   "present": 253,
+   "pct": 100,
+   "type": "string",
+   "distinct": 6,
+   "samples": [
+    "SWAP_COMPLETED",
+    "YCU_DB_DOOR_OPENED",
+    "SWAP_REQ_CREATED",
+    "online",
+    "SEAT_OPENED",
+    "offline"
+   ]
+  },
+  "state_id": {
+   "present": 100,
+   "pct": 100,
+   "type": "int",
+   "distinct": 6,
+   "samples": [
+    "6",
+    "3",
+    "1",
+    "2",
+    "40",
+    "35"
+   ],
+   "min": 1.0,
+   "max": 40.0,
+   "median": 2.0
+  },
+  "surge_request_id": {
+   "present": 2,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "185449885",
+    "185449857"
+   ],
+   "min": 185449857.0,
+   "max": 185449885.0,
+   "median": 185449871.0
+  },
+  "swap_type": {
+   "present": 182,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "1",
+    "2"
+   ],
+   "min": 1.0,
+   "max": 2.0,
+   "median": 1.0
+  },
+  "switch_time": {
+   "present": 4,
+   "pct": 100,
+   "type": "int",
+   "distinct": 2,
+   "samples": [
+    "1782325800",
+    "1782323948"
+   ],
+   "min": 1782323948.0,
+   "max": 1782325800.0,
+   "median": 1782325800.0
+  },
+  "timestamp": {
+   "present": 253,
+   "pct": 100,
+   "type": "int",
+   "distinct": 124,
+   "samples": [
+    "1782320364398",
+    "1782320365075",
+    "1782320364690",
+    "1782320363",
+    "1782320363238",
+    "1782320362836"
+   ],
+   "min": 1782320336.0,
+   "max": 1782320365075.0,
+   "median": 1782320357.0
+  },
+  "timings.end_hr": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "24"
+   ],
+   "min": 24.0,
+   "max": 24.0,
+   "median": 24.0
+  },
+  "timings.start_hr": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "7"
+   ],
+   "min": 7.0,
+   "max": 7.0,
+   "median": 7.0
+  },
+  "token_id": {
+   "present": 155,
+   "pct": 100,
+   "type": "int",
+   "distinct": 105,
+   "samples": [
+    "56350392",
+    "56350452",
+    "56350498",
+    "56350509",
+    "56350507",
+    "56350510"
+   ],
+   "min": 56346832.0,
+   "max": 56350510.0,
+   "median": 56350452.0
+  },
+  "token_type_id": {
+   "present": 46,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1"
+   ],
+   "min": 1.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "units_to_deduct": {
+   "present": 2,
+   "pct": 100,
+   "type": "string",
+   "distinct": 2,
+   "samples": [
+    "0.93",
+    "1.79"
+   ],
+   "min": 0.93,
+   "max": 1.79,
+   "median": 1.36
+  },
+  "user_id": {
+   "present": 696,
+   "pct": 100,
+   "type": "int",
+   "distinct": 277,
+   "samples": [
+    "10390037",
+    "9263310",
+    "9624856",
+    "10209868",
+    "10244058",
+    "5980956"
+   ],
+   "min": 2.0,
+   "max": 10392906.0,
+   "median": 9694897.5
+  },
+  "valid": {
+   "present": 1,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "will_charge": {
+   "present": 2,
+   "pct": 100,
+   "type": "bool",
+   "distinct": 1,
+   "samples": [
+    "true"
+   ]
+  },
+  "ymax_id": {
+   "present": 110,
+   "pct": 100,
+   "type": "int",
+   "distinct": 41,
+   "samples": [
+    "403",
+    "748",
+    "777",
+    "761",
+    "647",
+    "327"
+   ],
+   "min": 173.0,
+   "max": 1079.0,
+   "median": 636.5
+  },
+  "yuzen_request.cust_user_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "8115361"
+   ],
+   "min": 8115361.0,
+   "max": 8115361.0,
+   "median": 8115361.0
+  },
+  "yuzen_request.request_type_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1"
+   ],
+   "min": 1.0,
+   "max": 1.0,
+   "median": 1.0
+  },
+  "yuzen_request.reservation_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "7884895"
+   ],
+   "min": 7884895.0,
+   "max": 7884895.0,
+   "median": 7884895.0
+  },
+  "yuzen_request.token_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "1537645"
+   ],
+   "min": 1537645.0,
+   "max": 1537645.0,
+   "median": 1537645.0
+  },
+  "yuzen_request.yuzen_user_id": {
+   "present": 1,
+   "pct": 100,
+   "type": "int",
+   "distinct": 1,
+   "samples": [
+    "9746911"
+   ],
+   "min": 9746911.0,
+   "max": 9746911.0,
+   "median": 9746911.0
+  },
+  "zone_ids[]": {
+   "present": 184,
+   "pct": 100,
+   "type": "int",
+   "distinct": 18,
+   "samples": [
+    "6975",
+    "7506",
+    "8334",
+    "6882",
+    "8027",
+    "7823"
+   ],
+   "min": 6882.0,
+   "max": 8366.0,
+   "median": 7506.0
+  },
+  "zone_ids[]#": {
+   "present": 184,
+   "pct": 100,
+   "type": "int",
+   "distinct": 5,
+   "samples": [
+    "2",
+    "1",
+    "12",
+    "15",
+    "3"
+   ],
+   "min": 1.0,
+   "max": 15.0,
+   "median": 1.0
+  }
+ },
+ "telemetry": {
+  "mcu_odo_reading_current": {
+   "meaning": "Lifetime odometer from the Motor Control Unit",
+   "expected": "raw MCU units (≈ metres ×10); large & monotonic per bike",
+   "present_rows": 828,
+   "min": 0.0,
+   "max": 138713900.0,
+   "median": 21095400.0
+  },
+  "bike_odo_reading_before_mcu_swap": {
+   "meaning": "Odometer snapshot before a battery swap",
+   "expected": "same unit as mcu_odo_reading_current",
+   "present_rows": 333,
+   "min": 0.0,
+   "max": 131789600.0,
+   "median": 47150800.0
+  },
+  "mcu_odo_reading_at_swap": {
+   "meaning": "Odometer at the moment of swap",
+   "expected": "same unit as odometer",
+   "present_rows": 333,
+   "min": 0.0,
+   "max": 69607600.0,
+   "median": 17001500.0
+  },
+  "odo_current_flow": {
+   "meaning": "Odometer used by the current billing flow",
+   "expected": "odometer unit",
+   "present_rows": 346,
+   "min": 96600.0,
+   "max": 69709500.0,
+   "median": 21433200.0
+  },
+  "odo_new_table": {
+   "meaning": "Odometer recorded to the new ledger table",
+   "expected": "odometer unit",
+   "present_rows": 346,
+   "min": 5373500.0,
+   "max": 132147300.0,
+   "median": 48180900.0
+  },
+  "bike_remaining_mileage": {
+   "meaning": "Estimated remaining range",
+   "expected": "metres (e.g. 11300 = 11.3 km, 53700 = 53.7 km)",
+   "present_rows": 194,
+   "min": 0.0,
+   "max": 57500.0,
+   "median": 17600.0
+  },
+  "battery_available_energy": {
+   "meaning": "Battery energy available, normalised",
+   "expected": "fraction 0.0–1.0 (×100 = %)",
+   "present_rows": 502,
+   "min": 0.0,
+   "max": 0.98,
+   "median": 0.59
+  },
+  "battery_available_energy_0": {
+   "meaning": "Per-pack available energy (pack 0)",
+   "expected": "fraction 0.0–1.0",
+   "present_rows": 149,
+   "min": 0.04,
+   "max": 0.98,
+   "median": 0.77
+  },
+  "combined_battery_available_energy": {
+   "meaning": "Total available energy across packs",
+   "expected": "fraction 0.0–1.0",
+   "present_rows": 78,
+   "min": 0.04,
+   "max": 0.98,
+   "median": 0.815
+  },
+  "bms_soc": {
+   "meaning": "Battery State of Charge from the BMS",
+   "expected": "percent 0–100",
+   "present_rows": 131,
+   "min": 5.0,
+   "max": 100.0,
+   "median": 95.0
+  },
+  "bms_soe": {
+   "meaning": "Battery State of Energy from the BMS",
+   "expected": "percent 0–100",
+   "present_rows": 131,
+   "min": 0.0,
+   "max": 100.0,
+   "median": 46.0
+  },
+  "old_soc": {
+   "meaning": "State of charge of the removed (old) battery",
+   "expected": "percent 0–100",
+   "present_rows": 97,
+   "min": 0.0,
+   "max": 100.0,
+   "median": 31.0
+  },
+  "jd_units_to_deduct": {
+   "meaning": "Billable units deducted for the journey/action",
+   "expected": "currency/credit units; 0.00 = nothing charged",
+   "present_rows": 340,
+   "min": -280.0,
+   "max": 1690.0,
+   "median": 0.0
+  },
+  "ping_duration": {
+   "meaning": "Time the eligibility/handshake ping took",
+   "expected": "seconds",
+   "present_rows": 45,
+   "min": 0.0,
+   "max": 3527.0,
+   "median": 12.0
+  },
+  "latitude": {
+   "meaning": "GPS latitude of the event",
+   "expected": "decimal degrees (Mumbai ≈ 18.9–19.3)",
+   "present_rows": 576,
+   "min": 8.709,
+   "max": 30.6487,
+   "median": 19.0082
+  },
+  "longitude": {
+   "meaning": "GPS longitude of the event",
+   "expected": "decimal degrees (Mumbai ≈ 72.8–73.0)",
+   "present_rows": 576,
+   "min": 72.8122,
+   "max": 88.3848,
+   "median": 77.2562
+  }
+ }
+}
